@@ -1,4 +1,4 @@
-# Openpilot Subaru fork wiki
+# Openpilot Subaru fork
 ## Actively maintained branches
 * **subaru-giraffe-stable** - stable branch with comma subaru giraffe support
 * **subaru-giraffe-devel** - dev branch for supporting comma.ai subaru giraffe (relay)
