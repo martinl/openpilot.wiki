@@ -3,7 +3,7 @@
 * **subaru-giraffe-stable** - stable branch with comma subaru giraffe support
 * **subaru-giraffe-devel** - dev branch for supporting comma.ai subaru giraffe (relay)
 * **diy-giraffe-devel** - dev branch for DIY giraffe/wiring harness support
-* **devel** - commaai devel used for base for rebases and PR-s
+* **devel** - commaai devel used as base for rebases and PR-s
 
 ## Related links
 * [Bugsy Test-ES branch](https://github.com/bugsy924/openpilot/tree/Test-ES)
