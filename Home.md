@@ -7,6 +7,6 @@
 * **devel** - commaai devel used as base for rebases and PR-s
 
 ## Related links
-* [Bugsy Test-ES branch](https://github.com/bugsy924/openpilot/tree/Test-ES)
+* [Bugsy subaru branch](https://github.com/bugsy924/openpilot/)
 * [Comma Subaru wiki](https://community.comma.ai/wiki/index.php/Subaru)
 * [Creating Openpilot fingerprints](https://community.comma.ai/wiki/index.php/Creating_Fingerprints)
