@@ -142,10 +142,10 @@
 
 Replace eyesight with ACC buttons intercept board and static can messages?
 
-Openpilot:
+Openpilot model outputs
 
-- actuators.gas
-- actuators.brake
+- actuators.gas (0..1)
+- actuators.brake (0..1)
 
 toyota: apply_accel = actuators.gas - actuators.brake
 
@@ -154,12 +154,12 @@ Related brake signals
  - [Brake_Pedal][Brake_Pedal]  (0..500)  - brake pedal pressure
 
  - [ES_Brake][Brake_Pressure] - (0..400) Hold: 394 - electric brake pressure
- - [ES_Brake][__Status] - 0 no brake, 8 & 13 brake active
+ - [ES_Brake][State] - 0 no brake, 8 es active, 12 & 13 es brake active
 
  - [ES_Status][Cruise_Brake] (0/1) - 1 when brake pedal or electronic brake on
  - [ES_DashStatus][Brake_Pedal] (0/1) - 1 when brake pedal or electronic brake on
 
-Related gas signals
+Related gas/acceleration signals
  - [Throttle][Throttle_Cruise] (0..140)
  - [Throttle][Throttle_Pedal]
  - [Throttle][Throttle_Combo]
