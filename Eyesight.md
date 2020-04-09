@@ -34,10 +34,10 @@
 
   - Filter stock LKAS off message and chime
     - visual notification (10sec):
-      [ES_LKAS_State][LKAS_STATE] = 2
-    - sounds after visual (1sec):
-      [ES_LKAS_State][FCW_Cont_Beep] = 1
-      [ES_LKAS_State][FCW_Repeated_Beep] = 1
+      - [ES_LKAS_State][LKAS_STATE] = 2
+    - alert beeps after visual (1sec):
+      - [ES_LKAS_State][FCW_Cont_Beep] = 1
+      - [ES_LKAS_State][FCW_Repeated_Beep] = 1
 
     - Solution
       - rewrite lkas_state = 0 when incoming lkas_state = 2
@@ -55,6 +55,7 @@
     - Brake_Pressure
 
   - ES_Status
+    - Cruise_RPM
 
 ### LKAS
   - ES_LKAS controls steering
