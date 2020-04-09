@@ -162,8 +162,10 @@ Related gas signals
  - [Throttle][Throttle_Cruise] (0..140)
  - [Throttle][Throttle_Pedal]
  - [Throttle][Throttle_Combo]
+ - [Throttle][Engine_RPM]
 
- - [ES_Distance][Cruise_Throttle] (0..4000) LSB: 20 Size: 12
+ - [ES_Distance][Cruise_Throttle] (0..4000) LSB: 16 Size: 12 - based on Engine_RPM + desired acceleration?
+ - [ES_Status][Cruise_RPM] - Eyesight RPM output for ECM/TCM?
 
  - [ES_DashStatus][Cruise_Status] (0 = normal, 3 = hold)
 
