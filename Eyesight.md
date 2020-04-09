@@ -1,20 +1,32 @@
 # Eyesight
   
 ## TODO
-  - Test enabling stop and go:
+  - Test long control
+    - ES_Brake testing
+      - set es_status cruise_brake = 1
+      - set es_brake_state = 12/13
+      - set es_throttle_cruise: 808
+      - actuator.brake larger scaling factor (20-30)
+      - test slow down before turn
+      - engineering ui?
+
+    - ES_Distance Cruise_Throttle testing
+      - generate ES_Status Cruise_RPM
+  - Test stop and go
     - when in Hold and Car in front moved:
       - send ACC_Cancel to cancel ACC to get out of Hold (Engaged > Enabled)
       - send ACC_Resume to reengage ACC (Enabled > Engaged)?
         - DONE, does not work, cruise_cancel from hold sets handbrake
 
       - when in Hold and Car in front moved:
-        - send Brake or Throttle to cancel ACC / standstill (Engaged > Enabled)
+        - send Brake or Throttle to cancel ACC / standstill (Engaged > Enabled) - DONE
         - send ACC Resume to engage ACC (Enabled > Engaged)
-      - sending Brake_Pedal cancels and ACC Resume engages, quite slow (2-3sec) - DONE
-          - Fix msg sending logic (70x brake, 5x acc resume) - DONE, works
+          - sending Brake_Pedal cancels and ACC Resume engages, quite slow (2-3sec) - DONE
+          - Fix msg sending logic (70x brake, 5x acc resume) - DONE
           - use Close_Distance as faster trigger instead of lead car moved alert - DONE
           - test SNG on level ground - DONE
-          - test hill start - uphill works (holds brake on acc cancel and resumes), downhill - DONE
+          - test uphill SNG - DONE
+          - test downhill SNG - DONE
       - test ACC Resume reliability improvements (ES_Brake State/ES_DashStatus Cruise_State) - DONE
         - working sample
             - ES_Brake State changes 12 > 8 on Cruse_Resume, ES_DashStatus Cruise_State changes 0>2>0
