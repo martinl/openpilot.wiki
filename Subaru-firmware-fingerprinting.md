@@ -11,5 +11,5 @@ Currently known working SSM4 and OBD ECU information query commands for Subaru G
 - OBD VIN request (09 04)
 
 ## Resources
-- Example script for Panda CAN interface: [query_fw_ssm4_subaru.py](https://github.com/martinl/openpilot/blob/subaru-fw-fingerprinting/panda/examples/query_fw_ssm4_subaru.py)
-- [Openpilot patch](https://github.com/martinl/openpilot/commit/7048effa03589c3e9ba8c4a8beaf0acc1bcaebfc) for adding experimental firmware fingerprinting support
+- Example firmware versions query script for Panda CAN interface: [query_fw_ssm4_subaru.py](https://github.com/martinl/openpilot/blob/subaru-fw-fingerprinting/panda/examples/query_fw_ssm4_subaru.py)
+- [Openpilot patch](https://github.com/martinl/openpilot/commit/7048effa03589c3e9ba8c4a8beaf0acc1bcaebfc) for adding experimental Subaru firmware fingerprinting support
