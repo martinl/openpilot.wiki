@@ -94,13 +94,13 @@
   - 10Hz ES_LKAS_State - LKAS and FCW dash status and notifications
   - 10Hz ES_NEW_MSG_22
 
-- States
+### States
   - Enabled
   - Ready
   - Engaged
   - Hold
 
-- Buttons
+### Buttons
   - Cancel
   - Resume
   - Set
