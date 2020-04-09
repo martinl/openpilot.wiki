@@ -1,4 +1,4 @@
-Firmware fingerprinting is new method in Openpilot for identifying car models by using ECU firmware versions data.
+Firmware fingerprinting (FPv2) is new method in Openpilot for identifying different car models by using ECU firmware versions. Previous fingerprinting method (FPv1) is using unique canbus message counts which often causes fingerprint overlaps between different car models.
 
 Currently known working SSM4 and OBD ECU information query commands for Subaru Global Platform:
 
