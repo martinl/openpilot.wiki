@@ -139,12 +139,13 @@
 
 ### Enable openpilot long control / slow down before curves
 
+Replace eyesight with ACC buttons intercept board and static can messages?
+
 Openpilot:
 
 - actuators.gas
 - actuators.brake
 
-replace eyesight with ACC buttons intercept board and static can messages?
 toyota: apply_accel = actuators.gas - actuators.brake
 
 Related brake signals
