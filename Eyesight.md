@@ -21,7 +21,7 @@
         - non-working sample
             - ES_Brake State changes 12 > 0 on Cruise_Resume
 
-      - send ACC Resume and Set when ES is not engaged (using blinkers/joystick?) - DONE
+      - send ACC Resume and Set when ES is not engaged (using wipers) - DONE
         - Set and Resume works for enabled > engaged and changing ACC max speed, button press signal needs to be min 5ms (5 cycles in carcontroller 100Hz loop)
 
   - Test and log what happens on canbus when ES has faulted:
