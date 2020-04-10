@@ -4,7 +4,7 @@
   - Test long control
     - ES_Brake testing - DONE, changing es brake_status causes es fault
       - set es_status cruise_brake = 1
-      - set es_brake_state = 12/13
+      - if es_brake_state = 8 set es_brake_state = 12/13
       - set es_throttle_cruise: 808
       - actuator.brake larger scaling factor (20-30)
     - test slow down before turn
