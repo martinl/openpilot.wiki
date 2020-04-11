@@ -1,7 +1,7 @@
 ## TODO
   - Test long control
-    - Emulate Eyesight engaged state for car ECU-s using ES messages rewritten by Openpilot
-      - Keep Eyesight in ready or disabled state
+    - Emulate Eyesight engaged state for car ECU-s
+      - Keep Eyesight in ready state
         - rewrite CruiseControl Cruise_Activated = 0 for ES feedback
         - rewrite Cruise_Buttons button presses feedback?
         - set ES_Status Cruise_Activated = 1, Cruise_RPM = 0
@@ -44,6 +44,7 @@
       - send ACC Resume and Set when ES is not engaged (using wipers) - DONE
         - Set and Resume works for enabled > engaged and changing ACC max speed, button press signal needs to be min 5ms (5 cycles in carcontroller 100Hz loop)
   - Test and log using regular Cruise Control - DONE
+    - no difference in ES signals vs ACC, added icon signal to ES_DashStatus
   - Document the ES can messages frequency - DONE
   - Document the signals ES requires/checks from car
     - filter messages using panda and document which missing msgs create ES fault
