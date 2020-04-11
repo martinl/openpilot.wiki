@@ -3,7 +3,7 @@
     - Emulate Eyesight engaged state for car ECU-s using ES messages rewritten by Openpilot
       - Keep Eyesight in ready or disabled state
       - Control LKAS, throttle and brake
-      - Keep Pre-Collision Braking active
+      - Allow Pre-Collision Braking and other stock safety functions
     - ES_Brake testing - DONE: es faults after ~10 es_brake commands, likely due to feedback input from other ecu-s
       - if es_brake_state >= 8
         - set es_distance throttle_cruise = 808
