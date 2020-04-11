@@ -35,22 +35,16 @@
 
       - send ACC Resume and Set when ES is not engaged (using wipers) - DONE
         - Set and Resume works for enabled > engaged and changing ACC max speed, button press signal needs to be min 5ms (5 cycles in carcontroller 100Hz loop)
-
-  - Test and log what happens on canbus when ES has faulted:
-    - are button can messages still sent?
-    - does EPS accept ES_LKAS messages?
-
+  - Test and log using regular Cruise Control
   - Document the ES can messages frequency - DONE
   - Document the signals ES requires/checks from car
     - filter messages using panda and document which missing msgs create ES fault
-
   - Filter stock LKAS off message and chime
     - visual notification (10sec):
       - [ES_LKAS_State][LKAS_STATE] = 2
     - alert beeps after visual (1sec):
       - [ES_LKAS_State][FCW_Cont_Beep] = 1
       - [ES_LKAS_State][FCW_Repeated_Beep] = 1
-
     - Solution
       - rewrite lkas_state = 0 when incoming lkas_state = 2
       - record last frame when lkas_state changes to 2 > 0 and rewrite beeps = 0 for 100 frames (1 sec)
@@ -59,19 +53,23 @@
 ### ACC
   - ES_Distance contains acceleration and buttons status
     - Cruise_Throttle
+    - Cruise_Brake_Active
+    - Cruise_EPB
     - Cruise_Cancel
     - Cruise_Set
     - Cruise_Resume
 
   - ES_Brake
     - Brake_Pressure
+    - State (8 = cruise active, 12/13 = braking)
 
   - ES_Status
     - Cruise_RPM
+    - Brake_Lights
 
 ### LKAS
   - ES_LKAS controls steering
-    - LKAS_Output - steering torque
+    - LKAS_Output - steering torque request
 
   - ES_LKAS_State controls dash display and notifications
     - Keep_Hands_On_Wheel
