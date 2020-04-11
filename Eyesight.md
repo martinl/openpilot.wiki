@@ -8,6 +8,7 @@
         - set ES_Distance Cruise_Throttle = 808
         - set ES_Brake State = 8
       - Control ES LKAS, throttle and brake using openpilot
+          - create Cruise_RPM and Cruise_Throttle output functions for actuators input
       - Allow Pre-Collision Braking and other stock safety functions
     - ES_Brake testing - DONE: es faults after ~10 es_brake commands, likely due to feedback input from other ecu-s
       - if es_brake_state >= 8
@@ -18,9 +19,7 @@
         - set es_brake state = 12
         - set es_brake brake_pressure = 5
     - test slow down before turns
-    - engineering ui?
-    - ES_Distance Cruise_Throttle testing
-      - create Cruise_RPM and Cruise_Throttle output functions from actuators input
+    - engineering ui for long tuning?
   - Test stop and go - DONE, POC implemented
     - when in Hold and Car in front moved:
       - send ACC_Cancel to cancel ACC to get out of Hold (Engaged > Enabled)
