@@ -12,7 +12,7 @@
     - engineering ui?
     - ES_Distance Cruise_Throttle testing
       - create Cruise_RPM and Cruise_Throttle output functions from actuators input
-  - Test stop and go - DONE, POC implmented
+  - Test stop and go - DONE, POC implemented
     - when in Hold and Car in front moved:
       - send ACC_Cancel to cancel ACC to get out of Hold (Engaged > Enabled)
       - send ACC_Resume to reengage ACC (Enabled > Engaged)?
