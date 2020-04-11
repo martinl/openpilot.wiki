@@ -2,7 +2,7 @@
   
 ## TODO
   - Test long control
-    - ES_Brake testing - DONE, changing es brake_status causes es fault
+    - ES_Brake testing - DONE, does not brake, causes es fault after sending ~10 brake cmds
       - if es_brake_state >= 8
         - set es_status cruise_brake = 1
         - set es_status cruise_rpm = 128
