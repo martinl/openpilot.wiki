@@ -1,9 +1,10 @@
 ## TODO
   - Test long control
-    - ES_Brake testing - DONE: does not brake, causes es fault after sending ~10 brake cmds
+    - ES_Brake testing
       - if es_brake_state >= 8
         - set es_distance throttle_cruise = 808
-        - set es_status cruise_brake = 1
+        - set es_distance cruise_brake_active = 1
+        - set es_status brake_lights = 1
         - set es_status cruise_rpm = 128
         - set es_brake state = 12
         - set es_brake brake_pressure = 5
@@ -11,7 +12,7 @@
     - engineering ui?
     - ES_Distance Cruise_Throttle testing
       - create Cruise_RPM and Cruise_Throttle output functions from actuators input
-  - Test stop and go - DONE, slow POC implmented
+  - Test stop and go - DONE, POC implmented
     - when in Hold and Car in front moved:
       - send ACC_Cancel to cancel ACC to get out of Hold (Engaged > Enabled)
       - send ACC_Resume to reengage ACC (Enabled > Engaged)?
