@@ -1,6 +1,6 @@
 ## TODO
   - Test long control
-    - ES_Brake testing
+    - ES_Brake testing - DONE: es faults after ~10 es_brake commands, likely due to feedback input from other ecu-s
       - if es_brake_state >= 8
         - set es_distance throttle_cruise = 808
         - set es_distance cruise_brake_active = 1
