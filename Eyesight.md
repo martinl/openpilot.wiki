@@ -2,7 +2,7 @@
   - Test long control
     - Emulate Eyesight engaged state for car ECU-s using ES messages rewritten by Openpilot
       - Keep Eyesight in ready or disabled state
-        - rewrite CruiseControl Cruise_Activated = 0 ES feedback
+        - rewrite CruiseControl Cruise_Activated = 0 for ES feedback
         - rewrite Cruise_Buttons button presses feedback?
         - set ES_Status Cruise_Activated = 1, Cruise_RPM = 0
         - set ES_Distance Cruise_Throttle = 808
