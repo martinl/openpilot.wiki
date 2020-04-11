@@ -2,6 +2,11 @@
   - Test long control
     - Emulate Eyesight engaged state for car ECU-s using ES messages rewritten by Openpilot
       - Keep Eyesight in ready or disabled state
+        - rewrite CruiseControl Cruise_Activated = 0 ES feedback
+        - rewrite Cruise_Buttons button presses feedback?
+        - set ES_Status Cruise_Activated = 1, Cruise_RPM = 0
+        - set ES_Distance Cruise_Throttle = 808
+        - set ES_Brake State = 8
       - Control ES LKAS, throttle and brake using openpilot
       - Allow Pre-Collision Braking and other stock safety functions
     - ES_Brake testing - DONE: es faults after ~10 es_brake commands, likely due to feedback input from other ecu-s
