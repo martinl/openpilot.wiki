@@ -1,5 +1,9 @@
 ## TODO
   - Test long control
+    - Emulate Eyesight engaged state for car ECU-s using ES messages rewritten by Openpilot
+      - Keep Eyesight in ready or disabled state
+      - Control LKAS, throttle and brake
+      - Keep Pre-Collision Braking active
     - ES_Brake testing - DONE: es faults after ~10 es_brake commands, likely due to feedback input from other ecu-s
       - if es_brake_state >= 8
         - set es_distance throttle_cruise = 808
@@ -35,7 +39,7 @@
 
       - send ACC Resume and Set when ES is not engaged (using wipers) - DONE
         - Set and Resume works for enabled > engaged and changing ACC max speed, button press signal needs to be min 5ms (5 cycles in carcontroller 100Hz loop)
-  - Test and log using regular Cruise Control
+  - Test and log using regular Cruise Control - DONE
   - Document the ES can messages frequency - DONE
   - Document the signals ES requires/checks from car
     - filter messages using panda and document which missing msgs create ES fault
