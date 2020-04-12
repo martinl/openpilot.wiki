@@ -2,8 +2,8 @@
   - Test long control
     - Emulate Eyesight engaged state for car ECU-s
       - Keep Eyesight in ready state
-        - rewrite CruiseControl Cruise_Activated = 0 for ES feedback
-        - rewrite Cruise_Buttons button presses feedback?
+        - rewrite CruiseControl Cruise_Activated = 0 to keep ES in ready state
+        - rewrite Brake_Status ES_Brake = 0 to keep ES from faulting on ES_Brake
         - set ES_Status Cruise_Activated = 1, Cruise_RPM = 0
         - set ES_Distance Cruise_Throttle = 808
         - set ES_Brake State = 8
