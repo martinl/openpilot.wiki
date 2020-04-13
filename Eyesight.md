@@ -9,6 +9,7 @@
         - set ES_Brake Cruise_Activated = 1
       - Control ES LKAS, throttle and brake using openpilot
           - create Cruise_RPM and Cruise_Throttle output functions for actuators input
+            - Test using TCM RPM as input for Cruise_RPM
       - Allow Pre-Collision Braking and other stock safety functions passthrough
         - ES faults when PCB is activated
           - Do not set Brake_Status ES_Brake = 0 if ES side ES_Brake Cruise_Brake_Active = 1
