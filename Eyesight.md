@@ -13,14 +13,7 @@
       - Allow Pre-Collision Braking and other stock safety functions passthrough
         - ES faults when PCB is activated
           - Do not set Brake_Status ES_Brake = 0 if ES side ES_Brake Cruise_Brake_Active = 1
-    - ES_Brake testing - DONE: es faults after ~10 es_brake commands, likely due to feedback input from other ecu-s
-      - if es_brake_state >= 8
-        - set es_distance throttle_cruise = 808
-        - set es_distance cruise_brake_active = 1
-        - set es_status brake_lights = 1
-        - set es_status cruise_rpm = 128
-        - set es_brake state = 13
-        - set es_brake brake_pressure = 5
+      - Test if long control works without faked ES enabled state (CruiseControl rewrite is disabled)
     - test slow down before turns
     - engineering ui for long tuning?
   - Test stop and go - DONE, POC implemented
