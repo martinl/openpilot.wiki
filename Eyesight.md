@@ -11,7 +11,7 @@
           - create Cruise_RPM and Cruise_Throttle output functions for actuators input
       - Allow Pre-Collision Braking and other stock safety functions passthrough
         - ES faults when PCB is activated
-          - Allow Brake_Status ES_Brake if ES side ES_Brake Cruise_Brake = 1
+          - Do not set Brake_Status ES_Brake = 0 if ES side ES_Brake Cruise_Brake_Active = 1
     - ES_Brake testing - DONE: es faults after ~10 es_brake commands, likely due to feedback input from other ecu-s
       - if es_brake_state >= 8
         - set es_distance throttle_cruise = 808
