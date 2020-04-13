@@ -6,11 +6,12 @@
         - rewrite Brake_Status ES_Brake = 0 to keep ES from faulting on ES_Brake
         - set ES_Status Cruise_Activated = 1, Cruise_RPM = 0
         - set ES_Distance Cruise_Throttle = 808
-        - set ES_Brake State = 8
+        - set ES_Brake Cruise_Activated = 1
       - Control ES LKAS, throttle and brake using openpilot
           - create Cruise_RPM and Cruise_Throttle output functions for actuators input
       - Allow Pre-Collision Braking and other stock safety functions passthrough
         - ES faults when PCB is activated
+          - Allow Brake_Status ES_Brake if ES side ES_Brake Cruise_Brake = 1
     - ES_Brake testing - DONE: es faults after ~10 es_brake commands, likely due to feedback input from other ecu-s
       - if es_brake_state >= 8
         - set es_distance throttle_cruise = 808
