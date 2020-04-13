@@ -1,7 +1,7 @@
 ## TODO
   - Test long control
     - Emulate Eyesight engaged state for car ECU-s
-      - Keep Eyesight in ready state
+      - Keep Eyesight in ready state - DONE
         - rewrite CruiseControl Cruise_Activated = 0 to keep ES in ready state
         - rewrite Brake_Status ES_Brake = 0 to keep ES from faulting on ES_Brake
         - set ES_Status Cruise_Activated = 1, Cruise_RPM = 0
@@ -9,14 +9,15 @@
         - set ES_Brake State = 8
       - Control ES LKAS, throttle and brake using openpilot
           - create Cruise_RPM and Cruise_Throttle output functions for actuators input
-      - Allow Pre-Collision Braking and other stock safety functions
+      - Allow Pre-Collision Braking and other stock safety functions passthrough
+        - ES faults when PCB is activated
     - ES_Brake testing - DONE: es faults after ~10 es_brake commands, likely due to feedback input from other ecu-s
       - if es_brake_state >= 8
         - set es_distance throttle_cruise = 808
         - set es_distance cruise_brake_active = 1
         - set es_status brake_lights = 1
         - set es_status cruise_rpm = 128
-        - set es_brake state = 12
+        - set es_brake state = 13
         - set es_brake brake_pressure = 5
     - test slow down before turns
     - engineering ui for long tuning?
