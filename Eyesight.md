@@ -1,4 +1,4 @@
-## Enable openpilot long control
+## Openpilot longitudinal control
 
 Openpilot model outputs
 
