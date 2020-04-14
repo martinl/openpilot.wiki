@@ -1,13 +1,13 @@
 ## Openpilot longitudinal control
 
-Openpilot model outputs
+Openpilot model acceleration outputs (m/s2)
 
 - actuators.gas (0..1)
 - actuators.brake (0..1)
 
 Toyota: apply_accel = actuators.gas - actuators.brake
 
-Subaru Global Platform
+Subaru
 
 Related brake signals
  - [Brake_Pedal][Brake_Lights] (0/1) - 1 when brake pedal is pressed or cruise brake active
@@ -44,7 +44,7 @@ Related gas/acceleration signals
         - set ES_Status Cruise_Activated = 1, Cruise_RPM = 0
         - set ES_Distance Cruise_Throttle = 808
         - set ES_Brake Cruise_Activated = 1
-      - Control ES LKAS, throttle and brake using openpilot
+      - Control throttle and brake using openpilot
           - create Cruise_RPM and Cruise_Throttle output functions for openpilot actuators.gas / actuators.brake
       - Allow Pre-Collision Braking and other stock safety functions passthrough
         - ES faults when PCB is activated - DONE, needs more testing
