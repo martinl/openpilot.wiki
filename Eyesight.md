@@ -8,7 +8,7 @@
         - set ES_Distance Cruise_Throttle = 808
         - set ES_Brake Cruise_Activated = 1
       - Control ES LKAS, throttle and brake using openpilot
-          - create Cruise_RPM and Cruise_Throttle output functions for actuators input
+          - create Cruise_RPM and Cruise_Throttle output functions for openpilot actuators.gas / actuators.brake
       - Allow Pre-Collision Braking and other stock safety functions passthrough
         - ES faults when PCB is activated - DONE, needs more testing
           - Do not set Brake_Status ES_Brake = 0 if ES side ES_Brake Cruise_Brake_Active = 1
