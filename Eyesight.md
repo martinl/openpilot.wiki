@@ -1,3 +1,40 @@
+## Enable openpilot long control
+
+Openpilot model outputs
+
+- actuators.gas (0..1)
+- actuators.brake (0..1)
+
+Toyota: apply_accel = actuators.gas - actuators.brake
+
+Subaru Global Platform
+
+Related brake signals
+ - [Brake_Pedal][Brake_Lights] (0/1) - 1 when brake pedal is pressed or cruise brake active
+ - [Brake_Pedal][Brake_Pedal]  (0..500)  - brake pedal pressure
+
+ - [ES_Brake][Brake_Pressure] - (0..400) Hold: 394 - electric brake pressure
+ - [ES_Brake][Cruise_Brake_Lights] - switch on brake lights
+ - [ES_Brake][Cruise_Brake_Active] - cruise brake on
+ - [ES_Brake][Cruise_Activated] - cruise control activated
+
+ - [ES_Status][Brake_Lights] (0/1) - 1 when brake pedal or electronic brake on
+ - [ES_DashStatus][Brake_Lights] (0/1) - 1 when brake pedal or electronic brake on
+
+Related gas/acceleration signals
+ - [Throttle][Throttle_Cruise] (0..140)
+ - [Throttle][Throttle_Pedal]
+ - [Throttle][Throttle_Combo]
+ - [Throttle][Engine_RPM]
+
+ - [Transmission][RPM]
+
+ - [ES_Distance][Cruise_Throttle] (0..4000) input for [Throttle][Throttle_Cruise]
+ - [ES_Status][Cruise_RPM] - Eyesight RPM output for ECM/TCM
+
+ - [ES_DashStatus][Cruise_State] (0 = normal, 1 = hold+driver brake, 2 = ready, 3 = hold)
+
+
 ## TODO
   - Test long control
     - Emulate Eyesight engaged state for car ECU-s
@@ -107,10 +144,11 @@
   - Cancel
   - Resume
   - Set
+  - Increase follow distance
+  - Decrease follow distance
 
 ### Openpilot message frequencies
-- 18000 CarState = 100Hz
--   360 thermal  = 2Hz
+- CarState = 100Hz
 
 ### CAR CAN messages frequencies
 -  100Hz Steering
@@ -152,37 +190,3 @@
 -  0.8Hz NEW_MSG_37
 -  0.8Hz Dash_State
 -  0.8Hz NEW_MSG_43
-
-### Enable openpilot long control / slow down before curves
-
-Replace eyesight with ACC buttons intercept board and static can messages?
-
-Openpilot model outputs
-
-- actuators.gas (0..1)
-- actuators.brake (0..1)
-
-toyota: apply_accel = actuators.gas - actuators.brake
-
-Related brake signals
- - [Brake_Pedal][Brake_Pedal_On] (0/1) - 1 when brake pedal is pressed
- - [Brake_Pedal][Brake_Pedal]  (0..500)  - brake pedal pressure
-
- - [ES_Brake][Brake_Pressure] - (0..400) Hold: 394 - electric brake pressure
- - [ES_Brake][State] - 0 no brake, 8 es active, 12 & 13 es brake active
-
- - [ES_Status][Cruise_Brake] (0/1) - 1 when brake pedal or electronic brake on
- - [ES_DashStatus][Brake_Pedal] (0/1) - 1 when brake pedal or electronic brake on
-
-Related gas/acceleration signals
- - [Throttle][Throttle_Cruise] (0..140)
- - [Throttle][Throttle_Pedal]
- - [Throttle][Throttle_Combo]
- - [Throttle][Engine_RPM]
-
- - [ES_Distance][Cruise_Throttle] (0..4000) LSB: 16 Size: 12 - based on Engine_RPM + desired acceleration?
- - [ES_Status][Cruise_RPM] - Eyesight RPM output for ECM/TCM?
-
- - [ES_DashStatus][Cruise_Status] (0 = normal, 3 = hold)
-
- - [ES_LKAS_State][Traffic_light_Ahead] - Vehicle in front has moved (Crosstrek 2018)
