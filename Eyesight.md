@@ -34,6 +34,9 @@ Related gas/acceleration signals
 
  - [ES_DashStatus][Cruise_State] (0 = normal, 1 = hold+driver brake, 2 = ready, 3 = hold)
 
+Related Eyesight distance outputs
+- [ES_DashStatus][Far_Distance] (0..15) medium distance to object in front (m)
+- [ES_Distance][Close_Distance] (0..255) close distance to object in front (0..255 = 0..6m) 
 
 ## TODO
   - Test long control
@@ -53,16 +56,17 @@ Related gas/acceleration signals
         - works but stop and go goes to hold
     - test slow down before turns - DONE, does slow down somewhat. tuning?
     - engineering ui for long tuning
+
   - Test stop and go - DONE, POC implemented
     - when in Hold and Car in front moved:
-      - send ACC_Cancel to cancel ACC to get out of Hold (Engaged > Enabled)
-      - send ACC_Resume to reengage ACC (Enabled > Engaged)?
-        - DONE, does not work, cruise_cancel from hold sets handbrake
+      - send Cruise_Cancel to cancel ACC to get out of Hold (Engaged > Enabled)
+      - send Cruise_Resume to reengage ACC (Enabled > Engaged)?
+        - DONE, does not work, sending cruise_cancel when in hold sets handbrake
 
       - when in Hold and Car in front moved:
         - send Brake or Throttle to cancel ACC / standstill (Engaged > Enabled) - DONE
         - send ACC Resume to engage ACC (Enabled > Engaged)
-          - sending Brake_Pedal cancels and ACC Resume engages, quite slow (2-3sec) - DONE
+          - sending Brake_Pedal cancels and ACC Resume engages, quite slow (2-3sec) but works - DONE
           - Fix msg sending logic (70x brake, 5x acc resume) - DONE
           - use Close_Distance as faster trigger instead of lead car moved alert - DONE
           - test SNG on level ground - DONE
@@ -76,7 +80,7 @@ Related gas/acceleration signals
 
       - send ACC Resume and Set when ES is not engaged (using wipers) - DONE
         - Set and Resume works for enabled > engaged and changing ACC max speed, button press signal needs to be min 5ms (5 cycles in carcontroller 100Hz loop)
-  - Test and log using regular Cruise Control - DONE
+  - Test and log using Conventional Cruise Control - DONE
     - no difference in ES signals vs ACC, added icon signal to ES_DashStatus
   - Document the ES can messages frequency - DONE
   - Document the signals ES requires/checks from car
