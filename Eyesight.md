@@ -55,8 +55,9 @@ Related Eyesight distance outputs
           - Do not set Brake_Status ES_Brake = 0 if ES side ES_Brake Cruise_Brake_Active = 1
       - Test if long control works without faked ES enabled state (CruiseControl rewrite is disabled) - DONE
         - works but stop and go goes to hold
-    - test slow down before turns - DONE, does slow down somewhat. tuning?
-    - engineering ui for long tuning
+    - test slow down before turns - DONE, does slow down somewhat
+    - engineering ui for long tuning - DONE
+    - longitudinal PID tuning (how to measure results?)
 
   - Test stop and go - DONE, POC implemented
     - when in Hold and Car in front moved:
