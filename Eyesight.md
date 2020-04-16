@@ -36,7 +36,8 @@ Related gas/acceleration signals
 
 Related Eyesight distance outputs
 - [ES_DashStatus][Far_Distance] (0..15) medium distance to object in front (m)
-- [ES_Distance][Close_Distance] (0..255) close distance to object in front (0..255 = 0..6m) 
+- [ES_Distance][Close_Distance] (0..255) close distance to object in front (0..255 = 0..6m)
+- [ES_Distance][Distance_Swap] (0/1) close distance trigger 
 
 ## TODO
   - Test long control
