@@ -7,7 +7,7 @@ Openpilot model acceleration outputs (m/s2)
 
 Toyota: apply_accel = actuators.gas - actuators.brake
 
-Subaru
+Subaru global platform
 
 Related brake signals
  - [Brake_Pedal][Brake_Lights] (0/1) - 1 when brake pedal is pressed or cruise brake active
