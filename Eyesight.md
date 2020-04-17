@@ -1,21 +1,22 @@
 ## Openpilot longitudinal control
 
-Openpilot model acceleration outputs (m/s2)
+### Subaru global platform
 
-- actuators.gas (0..1)
-- actuators.brake (0..1)
-
-Toyota: apply_accel = actuators.gas - actuators.brake
-
-Subaru global platform
-
-Openpilot longitudinal control works by controlling engine power request (rpm), cruise throttle and cruise brake signals:
+Openpilot longitudinal control for Subaru global platform works by controlling engine power request (rpm), cruise throttle and cruise brake signals:
 
 - [ES_Brake][Brake_Pressure] (0..400) - Cruise brake pressure
 - [ES_Status][Cruise_RPM] - (0...4000) Cruise RPM output for ECM/TCM
 - [ES_Distance][Cruise_Throttle] - (0..4000) input for [Throttle][Throttle_Cruise]
 
-Related brake signals
+Eyesight remains active but not engaged, so PCB/AEB, FCW, LDW and other safety features are passed through.
+It is possible to implement basic acceleration and braking control by linearly scaling openpilot gas and brake actuators outputs but engine torque curves based output would be needed to accelerate and run the engine efficiently, similar to stock Eyesight system.
+
+### Openpilot model acceleration outputs (m/s2)
+
+- actuators.gas (0..1)
+- actuators.brake (0..1)
+
+#### Related brake signals
  - [Brake_Pedal][Brake_Lights] (0/1) - 1 when brake pedal is pressed or cruise brake active
  - [Brake_Pedal][Brake_Pedal]  (0..500)  - brake pedal pressure
 
@@ -27,7 +28,7 @@ Related brake signals
  - [ES_Status][Brake_Lights] (0/1) - 1 when brake pedal or electronic brake on
  - [ES_DashStatus][Brake_Lights] (0/1) - 1 when brake pedal or electronic brake on
 
-Related gas/acceleration signals
+#### Related gas/acceleration signals
  - [Throttle][Throttle_Cruise] (0..140)
  - [Throttle][Throttle_Pedal]
  - [Throttle][Throttle_Combo]
@@ -40,7 +41,7 @@ Related gas/acceleration signals
 
  - [ES_DashStatus][Cruise_State] (0 = normal, 1 = hold+driver brake, 2 = ready, 3 = hold)
 
-Related Eyesight distance outputs
+#### Related Eyesight distance outputs
 - [ES_DashStatus][Far_Distance] (0..15) medium distance to object in front @ 10Hz
 - [ES_Distance][Close_Distance] (0..255) 20Hz close distance to object in front (0..255 = 0..6m) @ 20Hz
 - [ES_Distance][Distance_Swap] (0/1) close distance trigger 
