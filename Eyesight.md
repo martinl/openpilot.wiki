@@ -153,9 +153,9 @@ It is possible to implement basic acceleration and braking control by linearly s
   - Hold
 
 ### Buttons
-  - Cancel
   - Resume
   - Set
+  - Cancel
   - Increase follow distance
   - Decrease follow distance
 
