@@ -57,12 +57,11 @@ It is possible to implement basic acceleration and braking control by linearly s
         - set ES_Brake Cruise_Activated = 1
       - Control throttle and brake using openpilot
           - create Cruise_RPM and Cruise_Throttle output functions for openpilot actuators.gas / actuators.brake
-      - Allow Pre-Collision Braking and other stock safety functions passthrough
-        - ES faults when PCB is activated - DONE, needs more testing
-          - Do not set Brake_Status ES_Brake = 0 if ES side ES_Brake Cruise_Brake_Active = 1
+      - Allow Pre-Collision Braking and other stock safety functions passthrough - DONE
+        - ES faults when PCB is activated - DONE
       - Test if long control works without faked ES enabled state (CruiseControl rewrite is disabled) - DONE
         - works but stop and go goes to hold
-    - test slow down before turns - DONE, does slow down somewhat
+    - test slow down before turns - DONE
     - engineering ui for long tuning - DONE
     - longitudinal PID tuning (how to measure results?)
 
