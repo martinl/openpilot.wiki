@@ -5,7 +5,7 @@
 Openpilot longitudinal control for Subaru global platform works by controlling engine power request (rpm), cruise throttle and cruise brake signals:
 
 - [ES_Status][Cruise_RPM] - (0...4000) Cruise RPM output for ECM/TCM
-- [ES_Distance][Cruise_Throttle] - (0..4000) input for [Throttle][Throttle_Cruise]
+- [ES_Distance][Cruise_Throttle] - (0..4000) output, related to [Throttle][Throttle_Cruise]
 - [ES_Brake][Brake_Pressure] (0..400) - Cruise brake pressure
 
 Eyesight remains active but not engaged, so PCB/AEB, FCW, LDW and other safety features are passed through.
