@@ -9,7 +9,7 @@ Openpilot longitudinal control for Subaru global platform works by controlling e
 - [ES_Brake][Brake_Pressure] (0..400) - Cruise brake pressure
 
 Eyesight remains active but not engaged, so PCB/AEB, FCW, LDW and other safety features are passed through.
-It is possible to do basic acceleration and braking control by linearly scaling openpilot gas and brake actuators outputs but engine torque curves based output signals would be needed to accelerate and run the engine more efficiently.
+It is possible to do basic acceleration and braking control by linearly scaling openpilot gas and brake actuators outputs but engine torque curve based output signals would be needed to accelerate and run the engine more efficiently, similar to stock Eyesight system.
 
 ### Openpilot model acceleration outputs (m/s2)
 
