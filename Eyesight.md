@@ -35,7 +35,7 @@ Related gas/acceleration signals
  - [ES_DashStatus][Cruise_State] (0 = normal, 1 = hold+driver brake, 2 = ready, 3 = hold)
 
 Related Eyesight distance outputs
-- [ES_DashStatus][Far_Distance] (0..15) medium distance to object in front (m) @ 10Hz
+- [ES_DashStatus][Far_Distance] (0..15) medium distance to object in front @ 10Hz
 - [ES_Distance][Close_Distance] (0..255) 20Hz close distance to object in front (0..255 = 0..6m) @ 20Hz
 - [ES_Distance][Distance_Swap] (0/1) close distance trigger 
 
