@@ -9,6 +9,12 @@ Toyota: apply_accel = actuators.gas - actuators.brake
 
 Subaru global platform
 
+Openpilot longitudinal control works by controlling engine power request (rpm), cruise throttle and cruise brake signals:
+
+- [ES_Brake][Brake_Pressure] (0..400) - Cruise brake pressure
+- [ES_Status][Cruise_RPM] - (0...4000) Cruise RPM output for ECM/TCM
+- [ES_Distance][Cruise_Throttle] - (0..4000) input for [Throttle][Throttle_Cruise]
+
 Related brake signals
  - [Brake_Pedal][Brake_Lights] (0/1) - 1 when brake pedal is pressed or cruise brake active
  - [Brake_Pedal][Brake_Pedal]  (0..500)  - brake pedal pressure
