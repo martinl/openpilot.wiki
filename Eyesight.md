@@ -1,6 +1,6 @@
-## Openpilot longitudinal control
+## Subaru global platform
 
-### Subaru global platform
+### Overview
 
 Openpilot longitudinal control for Subaru global platform works by controlling engine power request (rpm), cruise throttle and cruise brake signals:
 
@@ -8,10 +8,19 @@ Openpilot longitudinal control for Subaru global platform works by controlling e
 - [ES_Distance][Cruise_Throttle] - (0..4000) output, related to [Throttle][Throttle_Cruise]
 - [ES_Brake][Brake_Pressure] (0..400) - Cruise brake pressure
 
-Eyesight remains active but not engaged, so PCB/AEB, FCW, LDW and other safety features are passed through.
-It is possible to do basic acceleration and braking control by linearly scaling openpilot gas and brake actuators outputs but engine torque curve based output signals would be needed to accelerate and run the engine more efficiently, similar to stock Eyesight system. Longitudinal PID tuning is also required.
+With openpilot longitudinal control activated, Eyesight remains in ready state, so PCB/AEB and FCW safety features signals are passed through.
 
-### Openpilot model acceleration outputs (m/s2)
+It is currently possible to do basic acceleration and braking control by linearly scaling openpilot gas and brake actuators outputs. 
+
+TODO
+
+- acceleration control closely matching stock acc outputs  (rpm and throttle output singnals)
+- acceleration limits enforcement
+- longitudinal PID tuning
+
+### Details
+
+#### Openpilot model acceleration outputs (m/s2)
 
 - actuators.gas (0..1)
 - actuators.brake (0..1)
@@ -58,7 +67,7 @@ It is possible to do basic acceleration and braking control by linearly scaling 
       - Control throttle and brake using openpilot
           - create Cruise_RPM and Cruise_Throttle output functions for openpilot actuators.gas / actuators.brake
       - Allow Pre-Collision Braking and other stock safety functions passthrough - DONE
-        - ES faults when PCB is activated - DONE
+        - Fix ES fault when PCB is activated - DONE
       - Test if long control works without faked ES enabled state (CruiseControl rewrite is disabled) - DONE
         - works but stop and go goes to hold
     - test slow down before turns - DONE
