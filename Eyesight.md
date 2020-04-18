@@ -17,7 +17,7 @@ It is currently possible to do basic acceleration and braking control by linearl
 TODO
 
 - acceleration control modeled after stock acc outputs  (rpm and throttle output singnals)
-- acceleration limits enforcement
+- acceleration limits enforcement (min -3.5 m/s2, max 2.0 m/s2)
 - longitudinal PID tuning
 
 ### Details
