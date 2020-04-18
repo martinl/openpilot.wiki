@@ -68,8 +68,9 @@ TODO
         - set ES_Brake Cruise_Activated = 1
       - Control throttle and brake using openpilot
           - create Cruise_RPM and Cruise_Throttle output functions for openpilot actuators.gas / actuators.brake
-      - Allow Pre-Collision Braking and other stock safety functions passthrough - DONE
+      - Allow Pre-Collision Braking and other stock safety functions pass through
         - Fix ES fault when PCB is activated - DONE
+        - Implement Throttle Management passthrough
       - Test if long control works without faked ES enabled state (CruiseControl rewrite is disabled) - DONE
         - works but stop and go goes to hold
     - test slow down before turns - DONE
