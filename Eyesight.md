@@ -2,6 +2,8 @@
 
 ### Overview
 
+The project is currently proof of concept in early experimental stages and not safe for testing in public roads.
+
 Openpilot longitudinal control for Subaru global platform works by controlling engine power request (rpm), cruise throttle and cruise brake signals:
 
 - [ES_Status][Cruise_RPM] - (0...4000) Cruise RPM output for ECM/TCM
@@ -14,7 +16,7 @@ It is currently possible to do basic acceleration and braking control by linearl
 
 TODO
 
-- acceleration control closely matching stock acc outputs  (rpm and throttle output singnals)
+- acceleration control modeled after stock acc outputs  (rpm and throttle output singnals)
 - acceleration limits enforcement
 - longitudinal PID tuning
 
