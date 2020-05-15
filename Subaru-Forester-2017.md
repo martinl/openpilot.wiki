@@ -1,6 +1,6 @@
 Subaru Forester 2017 message frequencies
 
-| Count | Frequency | CAN ID HEX | CAN ID | Label | New preglobal signals |
+| Count | Frequency | CAN ID HEX | CAN ID | Label | Outback diff |
 | --- | --- | --- | --- | --- | --- |
 | 18000 | 100 | 2 | 2 | Steering | 2 |
 | 18000 | 100 | 140 | 320 | Throttle | 320 |
