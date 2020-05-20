@@ -6,3 +6,5 @@
 - Kf - lower this if your car oscillates and you've done everything else. It can be lowered to 0
 
 All of these parameters interact with each other so finding the balance is a bit experimental
+
+More info: https://rossfisher.me/2019/09/11/old-op-pid-tuning-guide/
