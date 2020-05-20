@@ -1,5 +1,3 @@
-# Openpilot PIF tuning
-
 - Kp too high = the car overshoots and undershoots center
 - Kp too low = the car doesn't turn enough
 - Ki - dampens the overshoot / undershoot of Kp and allows the car to be centered faster, allowing for a higher Kp value
