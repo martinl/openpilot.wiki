@@ -7,4 +7,6 @@
 
 All of these parameters interact with each other so finding the balance is a bit experimental
 
+-- by selfdrivingt3
+
 More info: https://rossfisher.me/2019/09/11/old-op-pid-tuning-guide/
