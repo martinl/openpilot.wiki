@@ -10,6 +10,6 @@
 * **subaru-giraffe-master** - stable branch with comma subaru giraffe support
 
 ## Related links
-* [Bugsy Subaru-PR branch](https://github.com/bugsy924/openpilot/)
 * [Comma Subaru wiki](https://github.com/commaai/openpilot/wiki/Subaru)
+* [Bugsy Subaru-PR branch](https://github.com/bugsy924/openpilot/)
 * [Creating Openpilot fingerprints](https://community.comma.ai/wiki/index.php/Creating_Fingerprints)
