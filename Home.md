@@ -1,9 +1,13 @@
 # Openpilot Subaru fork
 ## Actively maintained branches
+* **subaru-PR-master** - main branch for upstreaming preglobal models (https://github.com/commaai/openpilot/pull/1489)
+* **subaru-PR-test** - test branch for subaru-PR-master, experimental FPv2 support
+* **master** - commaai devel used as base for rebases and PR-s
+
+## Inactive branches (since 2020-05)
 * **subaru-giraffe-stable** - stable branch with comma subaru giraffe support
 * **subaru-giraffe-devel** - dev branch for supporting comma.ai subaru giraffe (relay), rebased from comma devel
 * **subaru-giraffe-master** - stable branch with comma subaru giraffe support
-* **master** - commaai devel used as base for rebases and PR-s
 
 ## Related links
 * [Bugsy subaru branch](https://github.com/bugsy924/openpilot/)
