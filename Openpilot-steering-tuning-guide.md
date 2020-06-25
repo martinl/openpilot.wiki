@@ -8,5 +8,3 @@
 All of these parameters interact with each other so finding the balance is a bit experimental
 
 Source: https://github.com/kegman/openpilot/blob/kegman-0.7.5/README.md
-
-See also: https://rossfisher.me/2019/09/11/old-op-pid-tuning-guide/
