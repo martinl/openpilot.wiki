@@ -17,6 +17,7 @@ It is currently possible to do basic acceleration and braking control by linearl
 - acceleration control modeled after stock acc outputs  (rpm and throttle output singnals)
 - acceleration limits enforcement (min -3.5 m/s2, max 2.0 m/s2)
 - longitudinal PID tuning
+- test if mapping [ES_Distance][Close_Distance] and [ES_DashStatus][Far_Distance] to openpilot radar interface improves detection reliability
 
 ### Details
 
