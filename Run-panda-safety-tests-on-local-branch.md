@@ -5,6 +5,8 @@ cd ../openpilot
 pipenv shell
 export PYTHONPATH=$PWD
 git submodule update --remote panda
+echo "copying local replay routes for panda safety_replay"
+cp local_routes/*.bz2 panda/tests/safety_replay/
 echo "running panda safety unittests" && \
 scons -c && \
 scons -j4 opendbc/ cereal/ && \
