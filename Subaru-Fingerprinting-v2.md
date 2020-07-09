@@ -64,9 +64,37 @@ Found FW versions
 }
 ```
 
-- Copy the FW versions obtained in previous step by ECU address (0x780) into the "FW_FINGERPRINTS" section of  
-    `/data/openpilot/selfdrive/car/subaru/values.py`  
-
+- Copy the FW versions obtained in previous step by car model and ECU address (0x780) into the "FW_FINGERPRINTS" section of  
+    `/data/openpilot/selfdrive/car/subaru/values.py`  eg:
+````
+  CAR.IMPREZA: {
+    # 2018 Crosstrek - EDM / @martinl
+    # 2018 Impreza - ADM / @Michael
+    # Ecu, addr, subaddr: ROM ID
+    (Ecu.esp, 0x7b0, None): [
+      b'\x7a\x94\x3f\x90\x00',
+      b'\xa2 \x185\x00',
+    ],
+    (Ecu.eps, 0x746, None): [
+      b'\x7a\xc0\x0c\x00',
+      b'z\xc0\b\x00',
+    ],
+    (Ecu.fwdCamera, 0x787, None): [
+      b'\x00\x00\x64\xb5\x1f\x40\x20\x0e',
+      b'\x00\x00d\xdc\x1f@ \x0e',
+    ],
+    (Ecu.engine, 0x7e0, None): [
+      b'\xaa\x61\x66\x73\x07',
+      b'\xbeacr\a',
+      b'\x01XH3J2B0R\x00\x00\x00\x00\x00\x00\x00\x00',
+    ],
+    (Ecu.transmission, 0x7e1, None): [
+      b'\xe3\xe5\x46\x31\x00',
+      b'\xe4\xe5\x061\x00',
+      b'\x01R3E54631\x00\x00\x00\x00\x00\x00\x00\x00',
+    ],
+  },
+````
 - Turn off car's ignition
 - Switch Openpilot Enabled toggle in the menu On
 - Reboot EON/C2
