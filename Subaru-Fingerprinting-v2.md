@@ -52,7 +52,7 @@ Found FW versions
 }
 ````
 - Turn off car's ignition
-in same session run (one line):  
+- in same session run (one line):  
     `PYTHONPATH=/data/openpilot /data/openpilot/selfdrive/selfdrive/car/fw_versions.py --scan`  
 
 - Turn on the car's ignition, and wait up to ~20 seconds until you get a list of FW versions
