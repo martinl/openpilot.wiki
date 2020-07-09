@@ -1,6 +1,18 @@
 # Fingerprinting 2.0
 
-## Creating Full Fingerprint 2.0
+Fingerprinting 2.0 is using car ECU firmware versions to identify make and model
+
+## Prerequisites
+- switch to subaru-PR-test fork
+
+## Get Fingerprint 2.0
+
+Follow the guide in Openpilot Wiki
+https://github.com/commaai/openpilot/wiki/Fingerprinting
+
+## Get Full Fingerprint 2.0
+
+Full fingerprint scans all ecus in the car to get descriptions and firmware versions
 
 - Turn off car
 - Using Black Panda and EON:
