@@ -23,7 +23,7 @@
 - feature-stop-and-go
   - 05.07 - Global SNG POC (tx Brake_Pedal)
 - feature-subaru-long
-  - 03.06 - Global long POC (send ES_Brake, ES_Status, ES_DashStatus, Brake_Status, CruiseControl)
+  - 03.06 - Global long POC (tx ES_Brake, ES_Status, ES_DashStatus, Brake_Status, CruiseControl)
 - feature_stop_and_go
   - 07.04 - Subaru Giraffe SNG POC (send Brake_Pedal)
 - master
