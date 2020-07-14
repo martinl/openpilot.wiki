@@ -26,12 +26,12 @@ Full fingerprint scans all ecus in the car to get descriptions and firmware vers
 in first session run:  
     `/data/openpilot/selfdrive/boardd/boardd`  
 in second session run (one line):  
-    `PYTHONPATH=/data/openpilot /data/openpilot/selfdrive/selfdrive/car/fw_versions_subaru.py --scan`  
+    `PYTHONPATH=/data/openpilot /data/openpilot/selfdrive/selfdrive/car/ecu_list_subaru.py --scan`  
 
 - Turn on the car's ignition, and wait up to ~20 seconds until you get a list of ECU descriptions
 
 ````
-Found FW versions
+Found ECU descriptions
 {
   (Ecu.unknown, 0x7d0, None): [b'\xf1\x00\x00\x00\x02']
   (Ecu.unknown, 0x7e0, None): [b'2.0 DOHC                        ']
