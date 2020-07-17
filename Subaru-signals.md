@@ -24,8 +24,8 @@ steeringPressed | abs(ret.steeringTorque) > STEER_THRESHOLD[self.car_fingerprint
 cruiseState.enabled | ["CruiseControl"]['Cruise_Activated'] != 0 |
 cruiseState.available | ["CruiseControl"]['Cruise_On'] != 0 |
 cruiseState.speed | ["ES_DashStatus"]['Cruise_Set_Speed'] * CV.KPH_TO_MS |
-self.Units | cp.vl["Dash_State"]['Units'] |
-seatbeltUnlatched | cp.vl["Dashlights"]['SEATBELT_FL'] == 1 | 
+self.Units | ["Dash_State"]['Units'] |
+seatbeltUnlatched | ["Dashlights"]['SEATBELT_FL'] == 1 | 
 doorOpen | ["BodyInfo"]['DOOR_OPEN_RR'] | 
 doorOpen | ["BodyInfo"]['DOOR_OPEN_RL'] |
 doorOpen | ["BodyInfo"]['DOOR_OPEN_FR'] |
@@ -60,8 +60,8 @@ steeringPressed | abs(ret.steeringTorque) > STEER_THRESHOLD[self.car_fingerprint
 cruiseState.enabled | ["CruiseControl"]['Cruise_Activated'] != 0 |
 cruiseState.available | ["CruiseControl"]['Cruise_On'] != 0 |
 cruiseState.speed | ["ES_DashStatus"]['Cruise_Set_Speed'] * CV.KPH_TO_MS |
-_speedUnits_ | cp.vl["Dash_State"]['Units'] |
-seatbeltUnlatched | cp.vl["Dashlights"]['SEATBELT_FL'] == 1 |
+_speedUnits_ | ["Dash_State"]['Units'] |
+seatbeltUnlatched | ["Dashlights"]['SEATBELT_FL'] == 1 |
 doorOpen | ["BodyInfo"]['DOOR_OPEN_RR'] | 
 doorOpen | ["BodyInfo"]['DOOR_OPEN_RL'] |
 doorOpen | ["BodyInfo"]['DOOR_OPEN_FR'] |
