@@ -69,7 +69,7 @@ doorOpen | ["BodyInfo"]['DOOR_OPEN_RR'] | `SG_ DOOR_OPEN_RR : 27\|1@1+ (1,0) [0\
 doorOpen | ["BodyInfo"]['DOOR_OPEN_RL'] | `SG_ DOOR_OPEN_RL : 26\|1@1+ (1,0) [0\|1] "" XXX`
 doorOpen | ["BodyInfo"]['DOOR_OPEN_FR'] | `SG_ DOOR_OPEN_FR : 24\|1@1+ (1,0) [0\|1] "" XXX`
 doorOpen | ["BodyInfo"]['DOOR_OPEN_FL'] | `SG_ DOOR_OPEN_FL : 25\|1@1+ (1,0) [0\|1] "" XXX`
-steerError | ["Steering_Torque"]["LKA_Lockout"] == 1 | `SG_ LKA_Lockout : 27\|1@1+ (1,0) [0\|1] "" XXX`
+steerError | ["Steering_Torque"]["Steer_Error_1"] == 1 | `SG_ Steer_Error_1 : 27\|1@1+ (1,0) [0\|1] "" XXX`
 self.cruise_button | ["ES_CruiseThrottle"]["Cruise_Button"] | `SG_ Cruise_Button : 48\|3@1+ (1,0) [0\|7] "" XXX`
 self.ready | not ["ES_DashStatus"]["Not_Ready_Startup"] | `SG_ Not_Ready_Startup : 0\|3@1+ (1,0) [0\|7] "" XXX`
 self.es_accel_msg | copy(["ES_CruiseThrottle"]) | `BO_ 353 ES_CruiseThrottle: 8 XXX`
