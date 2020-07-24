@@ -10,7 +10,7 @@
 - feature-subaru-long
   - 03.06 - Global long POC (tx ES_Brake, ES_Status, ES_DashStatus, Brake_Status, CruiseControl)
 - feature_stop_and_go
-  - 07.04 - Subaru Giraffe SNG POC (send Brake_Pedal)
+  - 07.04 - Subaru Giraffe SNG POC (tx Brake_Pedal)
 - master
   - 10.07 - rebase from commaai/master
 - subaru-PR-test
@@ -47,11 +47,11 @@
 - ascent-2019
   - all stock
 - crosstrek-2020-fix
-  - experimental, dashcam only
+  - experimental
   - panda: crosstrek-2020-fix
   - opendbc: subaru-global-2020
 - crosstrek-2020-hybrid
-  - experimental, dashcam only
+  - experimental
   - panda: subaru-global-2020
   - opendbc: subaru-global-2020
 - feature-engineering-ui
@@ -59,15 +59,18 @@
 - feature-r-gear-blank-screen
   - all stock
 - feature-stop-and-go
+  - experimental
   - panda: subaru-stop-and-go
   - opendbc: feature-subaru-long
 - feature-subaru-FPv2
   - panda: Subaru-PR-master
   - opendbc: Subaru-PR-master
 - feature-subaru-long
+  - experimental
   - panda: feature-subaru-long
   - opendbc: feature-subaru-long
 - feature_stop_and_go
+  - experimental
   - panda: feature_stop_and_go
   - opendbc: subaru-giraffe-devel
 - forester-2019
