@@ -1,6 +1,6 @@
 ## openpilot, opendbc and panda branch desriptions and dependencies
 
-### panda branches
+### panda
 - Subaru-PR-master
   - 28.06 - split subaru legacy safety, reversed driver torque support for upstreaming
 - crosstrek-2020-fix
@@ -26,7 +26,7 @@
 - subaru-stop-and-go
   - 07.07 - Global and Preglobal SNG POC (tx Brake_Pedal)
 
-### opendbc branches
+### opendbc
 - Subaru-PR-master
   - 16.06 - preglobal gen, global no gen
 - devel
@@ -42,7 +42,7 @@
 - subaru-legacy-checksum
   - 31.05 - dev branch for implementing subaru legacy checksum support
 
-### openpilot branches
+### openpilot
 
 - ascent-2019
   - all stock
