@@ -96,4 +96,3 @@
   - opendbc: subaru-global-2020
 - subaru-stop-and-go
   - panda: subaru-stop-and-go
-  - opendbc: subaru-global-2020
