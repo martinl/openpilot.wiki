@@ -2,7 +2,7 @@
 
 ### panda branches
 - Subaru-PR-master
-  - 28.06 - split subaru legacy safety, flip torque for upstreaming
+  - 28.06 - split subaru legacy safety, reversed driver torque support for upstreaming
 - crosstrek-2020-fix
   - 11.07 - Crosstrek 2020 dev branch, brake press threshold 1
 - feature-stop-and-go
@@ -18,7 +18,7 @@
 - subaru-giraffe-devel
   - 24.05 - subaru giraffe support
 - subaru-giraffe-long
-  - 12.05 - Global long for subaru giraffe
+  - 12.05 - Global long support for subaru giraffe
 - subaru-global-2020
   - 11.07 - Crosstrek 2020 Hybrid (tx Brake_Pedal, custom rx checks)
 - subaru-long-master
@@ -47,13 +47,13 @@
 - ascent-2019
   - all stock
 - crosstrek-2020-fix
+  - experimental, dashcam only
   - panda: crosstrek-2020-fix
   - opendbc: subaru-global-2020
 - crosstrek-2020-hybrid
+  - experimental, dashcam only
   - panda: subaru-global-2020
   - opendbc: subaru-global-2020
-- crosstrek-2020-indi
-  - opendbc: feature-subaru-long
 - feature-engineering-ui
   - all stock
 - feature-r-gear-blank-screen
