@@ -75,7 +75,7 @@ self.ready | not ["ES_DashStatus"]["Not_Ready_Startup"] | `SG_ Not_Ready_Startup
 self.es_accel_msg | copy(["ES_CruiseThrottle"]) | `BO_ 353 ES_CruiseThrottle: 8 XXX`
 
 
-# Openpilot output messages (2020-07-23)
+# Openpilot output messages
 
 ## Global Platform
 
