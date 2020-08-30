@@ -1,12 +1,12 @@
 Supported Cars
 ------
 
-| Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below      | Review |
-| ----------| ------------------------------| ------------------| -----------------| -------------------| ------------------| ------------------|
-| Acura     | ILX 2016-18                   | AcuraWatch Plus   | openpilot        | 25mph<sup>1</sup>  | 25mph             | https://www.edmunds.com/acura/ilx/2015/review/
-| Acura     | RDX 2016-18                   | AcuraWatch Plus   | openpilot        | 25mph<sup>1</sup>  | 12mph             |
-| Honda     | Accord 2018-19                | All               | Stock            | 0mph               | 3mph              |
-| Honda     | Accord Hybrid 2018-20         | All               | Stock            | 0mph               | 3mph              |
+| Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below      |
+| ----------| ------------------------------| ------------------| -----------------| -------------------| ------------------| 
+| Acura     | [ILX 2016-18](https://www.edmunds.com/acura/ilx/2016/review/)                   | AcuraWatch Plus   | openpilot        | 25mph<sup>1</sup>  | 25mph             | 
+| Acura     | [RDX 2016-18](https://www.edmunds.com/acura/rdx/2016/review/)                   | AcuraWatch Plus   | openpilot        | 25mph<sup>1</sup>  | 12mph             |
+| Honda     | [Accord 2018-19](https://www.edmunds.com/honda/accord/2018/review/)                | All               | Stock            | 0mph               | 3mph              |
+| Honda     | [Accord Hybrid 2018-19](https://www.edmunds.com/honda/accord-hybrid/2018/review/)         | All               | Stock            | 0mph               | 3mph              |
 | Honda     | Civic Hatchback 2017-19       | Honda Sensing     | Stock            | 0mph               | 12mph             |
 | Honda     | Civic Sedan/Coupe 2016-18     | Honda Sensing     | openpilot        | 0mph               | 12mph             |
 | Honda     | Civic Sedan/Coupe 2019-20     | Honda Sensing     | Stock            | 0mph               | 2mph<sup>2</sup>  |
