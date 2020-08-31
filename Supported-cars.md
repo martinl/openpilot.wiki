@@ -57,18 +57,18 @@ Supported Cars
 | Toyota    | [Rav4 Hybrid 2019-20](https://www.edmunds.com/toyota/rav4-hybrid/2019/review/)           | All               | openpilot        | 0mph               | 0mph              |
 | Toyota    | [Sienna 2018-20](https://www.edmunds.com/toyota/sienna/2018/review/)                | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
 
-## Community supported cars
+## Community maintained cars
 
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below |
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------|
 | Buick     | Regal 2018<sup>1</sup>        | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
-| Cadillac  | ATS 2018<sup>1</sup>          | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
-| Chevrolet | Malibu 2017<sup>1</sup>       | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
-| Chevrolet | Volt 2017-18<sup>1</sup>      | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
-| Chrysler  | Pacifica 2017-18              | Adaptive Cruise   | Stock            | 0mph               | 9mph         |
-| Chrysler  | Pacifica 2020                 | Adaptive Cruise   | Stock            | 0mph               | 39mph        |
-| Chrysler  | Pacifica Hybrid 2017-18       | Adaptive Cruise   | Stock            | 0mph               | 9mph         |
-| Chrysler  | Pacifica Hybrid 2019-20       | Adaptive Cruise   | Stock            | 0mph               | 39mph        |
+| Cadillac  | [ATS 2018](https://www.edmunds.com/cadillac/ats/2018/review/)<sup>1</sup>          | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
+| Chevrolet | [Malibu 2017](https://www.edmunds.com/chevrolet/malibu/2017/review/)<sup>1</sup>       | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
+| Chevrolet | [Volt 2017-18](https://www.edmunds.com/chevrolet/volt/2017/review/)<sup>1</sup>      | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
+| Chrysler  | [Pacifica 2017-18](https://www.edmunds.com/chrysler/pacifica/2017/review/)              | Adaptive Cruise   | Stock            | 0mph               | 9mph         |
+| Chrysler  | [Pacifica 2020](https://www.edmunds.com/chrysler/pacifica/2020/review/)                 | Adaptive Cruise   | Stock            | 0mph               | 39mph        |
+| Chrysler  | [Pacifica Hybrid 2017-18](https://www.edmunds.com/chrysler/pacifica-hybrid/2017/review/)       | Adaptive Cruise   | Stock            | 0mph               | 9mph         |
+| Chrysler  | [Pacifica Hybrid 2019-20](https://www.edmunds.com/chrysler/pacifica-hybrid/2019/review)       | Adaptive Cruise   | Stock            | 0mph               | 39mph        |
 | Genesis   | G80 2018                      | All               | Stock            | 0mph               | 0mph         |
 | Genesis   | G90 2018                      | All               | Stock            | 0mph               | 0mph         |
 | GMC       | Acadia Denali 2018<sup>2</sup>| Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
