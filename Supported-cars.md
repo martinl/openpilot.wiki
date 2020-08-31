@@ -16,46 +16,46 @@ Supported Cars
 | Honda     | [Fit 2018-19](https://www.edmunds.com/honda/fit/2018/review/)                   | Honda Sensing     | openpilot        | 25mph<sup>1</sup>  | 12mph             |
 | Honda     | [HR-V 2019](https://www.edmunds.com/honda/hr-v/2019/)                     | Honda Sensing     | openpilot        | 25mph<sup>1</sup>  | 12mph             |
 | Honda     | [Insight 2019-20](https://www.edmunds.com/honda/insight/2019/)               | Honda Sensing     | Stock            | 0mph               | 3mph              |
-| Honda     | Odyssey 2018-20               | Honda Sensing     | openpilot        | 25mph<sup>1</sup>  | 0mph              |
-| Honda     | Passport 2019                 | All               | openpilot        | 25mph<sup>1</sup>  | 12mph             |
-| Honda     | Pilot 2016-18                 | Honda Sensing     | openpilot        | 25mph<sup>1</sup>  | 12mph             |
-| Honda     | Pilot 2019                    | All               | openpilot        | 25mph<sup>1</sup>  | 12mph             |
-| Honda     | Ridgeline 2017-20             | Honda Sensing     | openpilot        | 25mph<sup>1</sup>  | 12mph             |
-| Hyundai   | Sonata 2020                   | All               | Stock            | 0mph               | 0mph              |
-| Lexus     | CT Hybrid 2017-18             | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
-| Lexus     | ES 2019                       | All               | openpilot        | 0mph               | 0mph              |
-| Lexus     | ES Hybrid 2019                | All               | openpilot        | 0mph               | 0mph              |
-| Lexus     | IS 2017-2019                  | All               | Stock            | 22mph              | 0mph              |
-| Lexus     | IS Hybrid 2017                | All               | Stock            | 0mph               | 0mph              |
-| Lexus     | NX Hybrid 2018                | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
-| Lexus     | RX 2016-17                    | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
-| Lexus     | RX 2020                       | All               | openpilot        | 0mph               | 0mph              |
-| Lexus     | RX Hybrid 2016-19             | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
-| Lexus     | RX Hybrid 2020                | All               | openpilot        | 0mph               | 0mph              |
-| Toyota    | Avalon 2016                   | TSS-P             | Stock<sup>3</sup>| 20mph<sup>1</sup>  | 0mph              |
-| Toyota    | Avalon 2017-18                | All               | Stock<sup>3</sup>| 20mph<sup>1</sup>  | 0mph              |
-| Toyota    | Camry 2018-20                 | All               | Stock            | 0mph<sup>4</sup>   | 0mph              |
-| Toyota    | Camry Hybrid 2018-19          | All               | Stock            | 0mph<sup>4</sup>   | 0mph              |
-| Toyota    | C-HR 2017-19                  | All               | Stock            | 0mph               | 0mph              |
-| Toyota    | C-HR Hybrid 2017-19           | All               | Stock            | 0mph               | 0mph              |
-| Toyota    | Corolla 2017-19               | All               | Stock<sup>3</sup>| 20mph<sup>1</sup>  | 0mph              |
-| Toyota    | Corolla 2020                  | All               | openpilot        | 0mph               | 0mph              |
-| Toyota    | Corolla Hatchback 2019-20     | All               | openpilot        | 0mph               | 0mph              |
-| Toyota    | Corolla Hybrid 2020           | All               | openpilot        | 0mph               | 0mph              |
-| Toyota    | Highlander 2017-19            | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
-| Toyota    | Highlander Hybrid 2017-19     | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
-| Toyota    | Highlander 2020               | All               | openpilot        | 0mph               | 0mph              |
-| Toyota    | Highlander Hybrid 2020        | All               | openpilot        | 0mph               | 0mph              |
-| Toyota    | Prius 2016                    | TSS-P             | Stock<sup>3</sup>| 0mph               | 0mph              |
-| Toyota    | Prius 2017-20                 | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
-| Toyota    | Prius Prime 2017-20           | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
-| Toyota    | Rav4 2016                     | TSS-P             | Stock<sup>3</sup>| 20mph<sup>1</sup>  | 0mph              |
-| Toyota    | Rav4 2017-18                  | All               | Stock<sup>3</sup>| 20mph<sup>1</sup>  | 0mph              |
-| Toyota    | Rav4 2019-20                  | All               | openpilot        | 0mph               | 0mph              |
-| Toyota    | Rav4 Hybrid 2016              | TSS-P             | Stock<sup>3</sup>| 0mph               | 0mph              |
-| Toyota    | Rav4 Hybrid 2017-18           | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
-| Toyota    | Rav4 Hybrid 2019-20           | All               | openpilot        | 0mph               | 0mph              |
-| Toyota    | Sienna 2018-20                | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
+| Honda     | [Odyssey 2018-20](https://www.edmunds.com/honda/odyssey/2018/review/)               | Honda Sensing     | openpilot        | 25mph<sup>1</sup>  | 0mph              |
+| Honda     | [Passport 2019](https://www.edmunds.com/honda/passport/2019/)                 | All               | openpilot        | 25mph<sup>1</sup>  | 12mph             |
+| Honda     | [Pilot 2016-18](https://www.edmunds.com/honda/pilot/2016/review/)                 | Honda Sensing     | openpilot        | 25mph<sup>1</sup>  | 12mph             |
+| Honda     | [Pilot 2019](https://www.edmunds.com/honda/pilot/2019/)                    | All               | openpilot        | 25mph<sup>1</sup>  | 12mph             |
+| Honda     | [Ridgeline 2017-20](https://www.edmunds.com/honda/ridgeline/2017/review/)             | Honda Sensing     | openpilot        | 25mph<sup>1</sup>  | 12mph             |
+| Hyundai   | [Sonata 2020](https://www.edmunds.com/hyundai/sonata/2020/review/)                   | All               | Stock            | 0mph               | 0mph              |
+| Lexus     | [CT Hybrid 2017-18](https://www.topgear.com/car-reviews/lexus/ct-200h)             | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
+| Lexus     | [ES 2019](https://www.edmunds.com/lexus/es-350/2019/)                       | All               | openpilot        | 0mph               | 0mph              |
+| Lexus     | [ES Hybrid 2019](https://www.edmunds.com/lexus/es-300h/2019/)                | All               | openpilot        | 0mph               | 0mph              |
+| Lexus     | [IS 2017-19](https://www.edmunds.com/lexus/is-300/2017/review/)                  | All               | Stock            | 22mph              | 0mph              |
+| Lexus     | [IS Hybrid 2017](https://www.edmunds.com/lexus/is-300/2017/review/)                | All               | Stock            | 0mph               | 0mph              |
+| Lexus     | [NX Hybrid 2018](https://www.edmunds.com/lexus/nx-300h/2018/review/)                | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
+| Lexus     | [RX 2016-17](https://www.edmunds.com/lexus/rx-450h/2016/review/)                    | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
+| Lexus     | [RX 2020](https://www.edmunds.com/lexus/rx-450h/2020/review/)                       | All               | openpilot        | 0mph               | 0mph              |
+| Lexus     | [RX Hybrid 2016-19](https://www.edmunds.com/lexus/rx-450h/2016/review/)             | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
+| Lexus     | [RX Hybrid 2020](https://www.edmunds.com/lexus/rx-450h/2020/review/)                 | All               | openpilot        | 0mph               | 0mph              |
+| Toyota    | [Avalon 2016](https://www.edmunds.com/toyota/avalon/2016/review/)                   | TSS-P             | Stock<sup>3</sup>| 20mph<sup>1</sup>  | 0mph              |
+| Toyota    | [Avalon 2017-18](https://www.edmunds.com/toyota/avalon/2017/review/)                | All               | Stock<sup>3</sup>| 20mph<sup>1</sup>  | 0mph              |
+| Toyota    | [Camry 2018-20](https://www.edmunds.com/toyota/camry/2018/review/)                 | All               | Stock            | 0mph<sup>4</sup>   | 0mph              |
+| Toyota    | [Camry Hybrid 2018-19](https://www.edmunds.com/toyota/camry/2018/review/)          | All               | Stock            | 0mph<sup>4</sup>   | 0mph              |
+| Toyota    | [C-HR 2017-19](https://www.edmunds.com/toyota/c-hr/2018/review/)                  | All               | Stock            | 0mph               | 0mph              |
+| Toyota    | [C-HR Hybrid 2017-19](https://www.edmunds.com/toyota/c-hr/2018/review/)           | All               | Stock            | 0mph               | 0mph              |
+| Toyota    | [Corolla 2017-19](https://www.edmunds.com/toyota/corolla/2017/review/)               | All               | Stock<sup>3</sup>| 20mph<sup>1</sup>  | 0mph              |
+| Toyota    | [Corolla 2020](https://www.edmunds.com/toyota/corolla/2020/review/)                  | All               | openpilot        | 0mph               | 0mph              |
+| Toyota    | [Corolla Hatchback 2019-20](https://www.edmunds.com/toyota/corolla/2020/review/)     | All               | openpilot        | 0mph               | 0mph              |
+| Toyota    | [Corolla Hybrid 2020](https://www.edmunds.com/toyota/corolla/2020/review/)           | All               | openpilot        | 0mph               | 0mph              |
+| Toyota    | [Highlander 2017-19](https://www.edmunds.com/toyota/highlander/2017/review/)            | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
+| Toyota    | [Highlander Hybrid 2017-19](https://www.edmunds.com/toyota/highlander/2017/review/)     | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
+| Toyota    | [Highlander 2020](https://www.edmunds.com/toyota/highlander/2020/review/)               | All               | openpilot        | 0mph               | 0mph              |
+| Toyota    | [Highlander Hybrid 2020](https://www.edmunds.com/toyota/highlander/2020/review/)        | All               | openpilot        | 0mph               | 0mph              |
+| Toyota    | [Prius 2016](https://www.edmunds.com/toyota/prius/2016/review/)                    | TSS-P             | Stock<sup>3</sup>| 0mph               | 0mph              |
+| Toyota    | [Prius 2017-20](https://www.edmunds.com/toyota/prius/2017/review/)                 | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
+| Toyota    | [Prius Prime 2017-20](https://www.edmunds.com/toyota/prius-prime/2017/review/)           | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
+| Toyota    | [Rav4 2016](https://www.edmunds.com/toyota/rav4/2016/review/)                     | TSS-P             | Stock<sup>3</sup>| 20mph<sup>1</sup>  | 0mph              |
+| Toyota    | [Rav4 2017-18](https://www.edmunds.com/toyota/rav4/2017/review/)                  | All               | Stock<sup>3</sup>| 20mph<sup>1</sup>  | 0mph              |
+| Toyota    | [Rav4 2019-20](https://www.edmunds.com/toyota/rav4/2019/review/)                  | All               | openpilot        | 0mph               | 0mph              |
+| Toyota    | [Rav4 Hybrid 2016](https://www.edmunds.com/toyota/rav4-hybrid/2016/review/)              | TSS-P             | Stock<sup>3</sup>| 0mph               | 0mph              |
+| Toyota    | [Rav4 Hybrid 2017-18](https://www.edmunds.com/toyota/rav4-hybrid/2017/review/)           | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
+| Toyota    | [Rav4 Hybrid 2019-20](https://www.edmunds.com/toyota/rav4-hybrid/2019/review/)           | All               | openpilot        | 0mph               | 0mph              |
+| Toyota    | [Sienna 2018-20](https://www.edmunds.com/toyota/sienna/2018/review/)                | All               | Stock<sup>3</sup>| 0mph               | 0mph              |
 
 ## Community supported cars
 
