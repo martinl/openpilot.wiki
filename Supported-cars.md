@@ -61,7 +61,7 @@ Supported Cars
 
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below |
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------|
-| Buick     | Regal 2018<sup>1</sup>        | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
+| Buick     | [Regal 2018](https://www.edmunds.com/buick/regal-sportback/2018/review/)<sup>1</sup>        | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
 | Cadillac  | [ATS 2018](https://www.edmunds.com/cadillac/ats/2018/review/)<sup>1</sup>          | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
 | Chevrolet | [Malibu 2017](https://www.edmunds.com/chevrolet/malibu/2017/review/)<sup>1</sup>       | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
 | Chevrolet | [Volt 2017-18](https://www.edmunds.com/chevrolet/volt/2017/review/)<sup>1</sup>      | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
