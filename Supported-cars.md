@@ -69,33 +69,33 @@ Supported Cars
 | Chrysler  | [Pacifica 2020](https://www.edmunds.com/chrysler/pacifica/2020/review/)                 | Adaptive Cruise   | Stock            | 0mph               | 39mph        |
 | Chrysler  | [Pacifica Hybrid 2017-18](https://www.edmunds.com/chrysler/pacifica-hybrid/2017/review/)       | Adaptive Cruise   | Stock            | 0mph               | 9mph         |
 | Chrysler  | [Pacifica Hybrid 2019-20](https://www.edmunds.com/chrysler/pacifica-hybrid/2019/review)       | Adaptive Cruise   | Stock            | 0mph               | 39mph        |
-| Genesis   | G80 2018                      | All               | Stock            | 0mph               | 0mph         |
-| Genesis   | G90 2018                      | All               | Stock            | 0mph               | 0mph         |
-| GMC       | Acadia Denali 2018<sup>2</sup>| Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
-| Holden    | Astra 2017<sup>1</sup>        | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
-| Hyundai   | Elantra 2017-19               | SCC + LKAS        | Stock            | 19mph              | 34mph        |
-| Hyundai   | Genesis 2015-16               | SCC + LKAS        | Stock            | 19mph              | 37mph        |
-| Hyundai   | Ioniq Electric Premium SE 2020| SCC + LKAS        | Stock            | 0mph               | 32mph        |
-| Hyundai   | Ioniq Electric Limited 2019   | SCC + LKAS        | Stock            | 0mph               | 32mph        |
-| Hyundai   | Kona 2017-19                  | SCC + LKAS        | Stock            | 22mph              | 0mph         |
-| Hyundai   | Kona EV 2019                  | SCC + LKAS        | Stock            | 0mph               | 0mph         |
-| Hyundai   | Palisade 2020                 | All               | Stock            | 0mph               | 0mph         |
-| Hyundai   | Santa Fe 2019                 | All               | Stock            | 0mph               | 0mph         |
-| Hyundai   | Sonata 2019                   | All               | Stock            | 0mph               | 0mph         |
-| Jeep      | Grand Cherokee 2016-18        | Adaptive Cruise   | Stock            | 0mph               | 9mph         |
-| Jeep      | Grand Cherokee 2019-20        | Adaptive Cruise   | Stock            | 0mph               | 39mph        |
-| Kia       | Forte 2018-19                 | SCC + LKAS        | Stock            | 0mph               | 0mph         |
-| Kia       | Optima 2017                   | SCC + LKAS/LDWS   | Stock            | 0mph               | 32mph        |
-| Kia       | Optima 2019                   | SCC + LKAS        | Stock            | 0mph               | 0mph         |
-| Kia       | Sorento 2018                  | SCC + LKAS        | Stock            | 0mph               | 0mph         |
-| Kia       | Stinger 2018                  | SCC + LKAS        | Stock            | 0mph               | 0mph         |
-| Nissan    | Leaf 2018-19<sup>2</sup>      | Propilot          | Stock            | 0mph               | 0mph         |
-| Nissan    | Rogue 2019<sup>2</sup>        | Propilot          | Stock            | 0mph               | 0mph         |
-| Nissan    | X-Trail 2017<sup>2</sup>      | Propilot          | Stock            | 0mph               | 0mph         |
-| Subaru    | Ascent 2019                   | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Crosstrek 2018-19             | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Forester 2017-20              | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Impreza 2017-19               | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Legacy 2015-18                | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Outback 2015-19               | EyeSight          | Stock            | 0mph               | 0mph         |
-| Volkswagen| Golf 2015-19                  | Driver Assistance | Stock            | 0mph               | 0mph         |
+| Genesis   | [G80 2018](https://www.edmunds.com/genesis/g80/2018/review)                      | All               | Stock            | 0mph               | 0mph         |
+| Genesis   | [G90 2018](https://www.edmunds.com/genesis/g90/2018/review)                      | All               | Stock            | 0mph               | 0mph         |
+| GMC       | [Acadia Denali 2018](https://www.edmunds.com/gmc/acadia/2018/review)<sup>2</sup>| Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
+| Holden    | [Astra 2017](https://www.caradvice.com.au/494838/2017-holden-astra-review/)<sup>1</sup>        | Adaptive Cruise   | openpilot        | 0mph               | 7mph         |
+| Hyundai   | [Elantra 2017-19](https://www.edmunds.com/hyundai/elantra/2017/review/)               | SCC + LKAS        | Stock            | 19mph              | 34mph        |
+| Hyundai   | [Genesis 2015-16](https://www.edmunds.com/hyundai/genesis/2015/review/)               | SCC + LKAS        | Stock            | 19mph              | 37mph        |
+| Hyundai   | [Ioniq Electric Premium SE 2020](https://www.edmunds.com/hyundai/ioniq-electric/2020/review/)| SCC + LKAS        | Stock            | 0mph               | 32mph        |
+| Hyundai   | [Ioniq Electric Limited 2019](https://www.edmunds.com/hyundai/ioniq-electric/2019/review/)   | SCC + LKAS        | Stock            | 0mph               | 32mph        |
+| Hyundai   | [Kona 2017-19](https://www.edmunds.com/hyundai/kona/2018/review/)                  | SCC + LKAS        | Stock            | 22mph              | 0mph         |
+| Hyundai   | [Kona EV 2019](https://www.edmunds.com/hyundai/kona-electric/2019/review/)                  | SCC + LKAS        | Stock            | 0mph               | 0mph         |
+| Hyundai   | [Palisade 2020](https://www.edmunds.com/hyundai/palisade/2020/review/)                 | All               | Stock            | 0mph               | 0mph         |
+| Hyundai   | [Santa Fe 2019](https://www.edmunds.com/hyundai/santa-fe/2019/review)                 | All               | Stock            | 0mph               | 0mph         |
+| Hyundai   | [Sonata 2019](https://www.edmunds.com/hyundai/sonata/2019/review/)                   | All               | Stock            | 0mph               | 0mph         |
+| Jeep      | [Grand Cherokee 2016-18](https://www.edmunds.com/jeep/grand-cherokee/2016/review/)        | Adaptive Cruise   | Stock            | 0mph               | 9mph         |
+| Jeep      | [Grand Cherokee 2019-20](https://www.edmunds.com/jeep/grand-cherokee/2019/review/)        | Adaptive Cruise   | Stock            | 0mph               | 39mph        |
+| Kia       | [Forte 2018-19](https://www.edmunds.com/kia/forte/2018/review/)                 | SCC + LKAS        | Stock            | 0mph               | 0mph         |
+| Kia       | [Optima 2017](https://www.edmunds.com/kia/optima/2017/review/)                   | SCC + LKAS/LDWS   | Stock            | 0mph               | 32mph        |
+| Kia       | [Optima 2019](https://www.edmunds.com/kia/optima/2019/review/)                   | SCC + LKAS        | Stock            | 0mph               | 0mph         |
+| Kia       | [Sorento 2018](https://www.edmunds.com/kia/sorento/2018/review/)                  | SCC + LKAS        | Stock            | 0mph               | 0mph         |
+| Kia       | [Stinger 2018](https://www.edmunds.com/kia/stinger/2018/review/)                  | SCC + LKAS        | Stock            | 0mph               | 0mph         |
+| Nissan    | [Leaf 2018-19](https://www.edmunds.com/nissan/leaf/2018/review/)<sup>2</sup>      | Propilot          | Stock            | 0mph               | 0mph         |
+| Nissan    | [Rogue 2019](https://www.edmunds.com/nissan/rogue/2019/review/)<sup>2</sup>        | Propilot          | Stock            | 0mph               | 0mph         |
+| Nissan    | [X-Trail 2017](https://www.caradvice.com.au/546705/2017-nissan-x-trail-review/)<sup>2</sup>      | Propilot          | Stock            | 0mph               | 0mph         |
+| Subaru    | [Ascent 2019](https://www.edmunds.com/subaru/ascent/2019/review/)                   | EyeSight          | Stock            | 0mph               | 0mph         |
+| Subaru    | [Crosstrek 2018-19](https://www.edmunds.com/subaru/crosstrek/2018/review/)             | EyeSight          | Stock            | 0mph               | 0mph         |
+| Subaru    | [Forester 2017-20](https://www.edmunds.com/subaru/forester/2017/review/)              | EyeSight          | Stock            | 0mph               | 0mph         |
+| Subaru    | [Impreza 2017-19](https://www.edmunds.com/subaru/impreza/2017/review/)               | EyeSight          | Stock            | 0mph               | 0mph         |
+| Subaru    | [Legacy 2015-18](https://www.edmunds.com/subaru/legacy/2015/review/)                | EyeSight          | Stock            | 0mph               | 0mph         |
+| Subaru    | [Outback 2015-19](https://www.edmunds.com/subaru/outback/2015/review/)               | EyeSight          | Stock            | 0mph               | 0mph         |
+| Volkswagen| [Golf 2015-19](https://www.edmunds.com/volkswagen/golf/2015/review/)                  | Driver Assistance | Stock            | 0mph               | 0mph         |
