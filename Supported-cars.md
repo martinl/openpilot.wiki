@@ -99,3 +99,5 @@ Supported Cars
 | Subaru    | [Legacy 2015-18](https://www.edmunds.com/subaru/legacy/2015/review/)                | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | [Outback 2015-19](https://www.edmunds.com/subaru/outback/2015/review/)               | EyeSight          | Stock            | 0mph               | 0mph         |
 | Volkswagen| [Golf 2015-19](https://www.edmunds.com/volkswagen/golf/2015/review/)                  | Driver Assistance | Stock            | 0mph               | 0mph         |
+
+Source: https://github.com/commaai/openpilot/blob/master/README.md
