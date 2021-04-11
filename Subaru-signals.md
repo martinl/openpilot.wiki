@@ -4,7 +4,7 @@
 
 For Gen2, there is no CruiseControl message and ES_Distance has moved to CAN1 (Outback 2020) or is missing (Crosstrek and Forester 2020). 10Hz ES_DashStatus is used instead of CruiseControl. Hybrid models use ["Throttle_Hybrid"]['Throttle_Pedal'] instead of ["Throttle"]['Throttle_Pedal'].
 
-TODO: Find a replacement signal for ["ES_Distance"]['Cruise_Cancel'] which can be used to disengage eyesight on brake and gas press
+TODO: Find a replacement signal for ["ES_Distance"]['Cruise_Cancel'] which can be used to disengage eyesight on brake and gas press - sending ["Brake_Pedal"]['Brake_Pedal'] = 1 to Eyesight on can2 might be one option, needs testing to verify
 
 ### subaru_global_2020_hybrid_generated.dbc
 openpilot signal | formula | dbc signal |
