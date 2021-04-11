@@ -3,7 +3,7 @@
 ## Global platform Gen2
 
 - Outback 2020
-  - CruiseControl and ES_Distance messages have moved to CAN1
+  - CruiseControl, Wheel_Speeds and ES_Distance messages have moved to CAN1
 - Crosstrek 2020 Hybrid and Forester 2020
   - CruiseControl and ES_Distance are missing
   - ["Throttle"]['Throttle_Pedal'] is replaced with ["Throttle_Hybrid"]['Throttle_Pedal']
