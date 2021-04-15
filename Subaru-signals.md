@@ -1,17 +1,18 @@
-# Openpilot input signals
+# Openpilot signals
 
 ## Global platform Gen2
 
 - Outback 2020
+  - can0 and can1 are swapped on eyesight connector (needs car harness pin swap)
   - CruiseControl, Wheel_Speeds and ES_Distance messages have moved to CAN1
-- Crosstrek 2020 Hybrid and Forester 2020
+  - sending ["ES_Distance"]['Cruise_Cancel'] = 1 to cancel on brake and gas press is replaced with ["Brake_Pedal"]['Brake_Pedal'] = 5 (needs testing)
+
+- Crosstrek 2020 Hybrid
   - CruiseControl and ES_Distance are missing
   - ["Throttle"]['Throttle_Pedal'] is replaced with ["Throttle_Hybrid"]['Throttle_Pedal']
   - ["Transmission"]['Gear'] is replaced with ["Transmission_Hybrid"]['Gear']
-  - 10Hz ES_DashStatus is used instead of CruiseControl
-
-All
-- ["ES_Distance"]['Cruise_Cancel'] = 1 to cancel on brake and gas press is replaced with ["Brake_Pedal"]['Brake_Pedal'] = 5 (needs testing)
+  - 10Hz ES_DashStatus is used instead of CruiseControl for Cruise_On and Cruise_Activated signals
+  - ["Brake_Pedal"]['Brake_Pedal'] signal includes Eyesight brake signal (need to find driver brake signal to cancel on brake and gas press)
 
 ### subaru_global_2020_hybrid_generated.dbc
 openpilot signal | formula | dbc signal |
