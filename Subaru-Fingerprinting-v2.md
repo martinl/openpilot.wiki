@@ -24,6 +24,7 @@ Full fingerprint scans all ecus in the car to get descriptions and firmware vers
 
 - Run these commands in 2 separate sessions (SSH into EON, run "tmux a" and press "\` + c" to create new sessions)...  
 in first session run:  
+    `pkill boardd`  
     `/data/openpilot/selfdrive/boardd/boardd`  
 in second session run (one line):  
     `PYTHONPATH=/data/openpilot /data/openpilot/selfdrive/car/ecu_list_subaru.py --scan`  
@@ -51,11 +52,10 @@ Found ECU descriptions
   (Ecu.unknown, 0x750, 0xec): [b'\xf1\x00\x00\x00\x00']
 }
 ````
-- Turn off car's ignition
 - in same session run (one line):  
     `PYTHONPATH=/data/openpilot /data/openpilot/selfdrive/car/fw_versions.py --scan`  
 
-- Turn on the car's ignition, and wait up to ~20 seconds until you get a list of FW versions
+- Wait up to ~20 seconds for the scan to complete until you get a list of FW versions
 
 ```
 Found FW versions
