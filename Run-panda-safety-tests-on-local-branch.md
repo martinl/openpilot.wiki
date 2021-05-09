@@ -26,3 +26,21 @@ use printf()
 +      printf("brake_pressed %d\n", brake_pressed);
 +      printf("brake_pedal %d\n", brake_pedal);
 ```
+
+### Run panda tests in docker
+```
+cat run_local_tests.sh
+RUN="docker run --rm panda /bin/bash -c"
+
+docker pull docker.io/commaai/panda:latest || true
+docker build --cache-from docker.io/commaai/panda:latest -t panda -f Dockerfile.panda .
+
+$RUN "cd /tmp/openpilot && \
+      cd panda/tests/misra && ./test_misra.sh"
+
+$RUN "cd /tmp/openpilot && \
+      scons -c && \
+      scons -j$(nproc) opendbc/ cereal/ && \
+      cd panda/tests/safety && \
+      ./test.sh"
+```
