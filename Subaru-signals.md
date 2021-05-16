@@ -14,13 +14,13 @@
   - 10Hz ES_DashStatus is used instead of CruiseControl for Cruise_On and Cruise_Activated signals
   - ["Brake_Hybrid"]['Brake'] on can1 is used instead of ["Brake_Pedal"]['Brake_Pedal'] and ["Brake_Status"]['Brake']
 
+## Global platform Hybrid
 ### subaru_global_2020_hybrid_generated.dbc
 openpilot signal | formula | dbc signal |
 -- | -- | -- |
-gas | ["Throttle"]['Throttle_Pedal'] / 255. | `SG_ Throttle_Pedal : 32\|8@1+ (1,0) [0\|255] "" XXX` |
 gas | ["Throttle_Hybrid"]['Throttle_Pedal'] / 255. | `SG_ Throttle_Pedal : 32\|8@1+ (1,0) [0\|255] "" XXX` |
 gasPressed | gas > 1e-5 |
-brakePressed | ["Brake_Pedal"]['Brake_Pedal'] > 1e-5 | `SG_ Brake_Pedal : 36\|12@1+ (1,0) [0\|65535] "" XXX`
+brakePressed | ["Brake_Hybrid"]['Brake'] | `SG_ Brake_Pedal : 24|8@1+ (1,0) [0|1] "" XXX`
 brakeLights | ret.brakePressed
 wheelSpeeds.fl | ["Wheel_Speeds"]['FL'] * CV.KPH_TO_MS | `SG_ FL : 51\|13@1+ (0.057,0) [0\|255] "kph" XXX`
 wheelSpeeds.fr | ["Wheel_Speeds"]['FR'] * CV.KPH_TO_MS | `SG_ FR : 12\|13@1+ (0.057,0) [0\|255] "kph" XXX`
@@ -49,14 +49,14 @@ steerError | ["Steering_Torque"]['Steer_Error_1'] == 1 | `SG_ Steer_Error_1 : 12
 steerWarning | ["Steering_Torque"]['Steer_Warning'] == 1 | `SG_ Steer_Warning : 29\|1@1+ (1,0) [0\|1] "" XXX`
 self.es_lkas_msg | copy(["ES_LKAS_State"]) | `BO_ 802 ES_LKAS_State: 8 XXX`
 
-## Global platform Gen1
+## Global platform
 ### subaru_global_2017_generated.dbc
 
 openpilot signal | formula | dbc signal |
 -- | -- | -- |
 gas | ["Throttle"]['Throttle_Pedal'] / 255. | `SG_ Throttle_Pedal : 32\|8@1+ (1,0) [0\|255] "" XXX` |
 gasPressed | gas > 1e-5 |
-brakePressed | ["Brake_Pedal"]['Brake_Pedal'] > 1e-5 | `SG_ Brake_Pedal : 36\|12@1+ (1,0) [0\|65535] "" XXX`
+brakePressed | ["Brake_Status"]['Brake'] | `SG_ Brake : 62|1@1+ (1,0) [0|1] "" XXX`
 brakeLights | ret.brakePressed
 wheelSpeeds.fl | ["Wheel_Speeds"]['FL'] * CV.KPH_TO_MS | `SG_ FL : 51\|13@1+ (0.057,0) [0\|255] "kph" XXX`
 wheelSpeeds.fr | ["Wheel_Speeds"]['FR'] * CV.KPH_TO_MS | `SG_ FR : 12\|13@1+ (0.057,0) [0\|255] "kph" XXX`
@@ -125,6 +125,22 @@ self.es_accel_msg | copy(["ES_CruiseThrottle"]) | `BO_ 353 ES_CruiseThrottle: 8 
 
 
 # Openpilot output messages
+
+## Global Platform Gen2
+Cancel on gas and brake press message (ES_Distance) is replaced with Brake_Pedal
+
+```
+BO_ 313 Brake_Pedal: 8 XXX
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" XXX
+ SG_ Counter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ Signal1 : 12|4@1+ (1,0) [0|15] "" XXX
+ SG_ Speed : 16|12@1+ (0.05625,0) [0|255] "kph" XXX
+ SG_ Signal2 : 28|6@1+ (1,0) [0|63] "" XXX
+ SG_ Brake_Lights : 34|1@1+ (1,0) [0|1] "" XXX
+ SG_ Signal3 : 35|1@1+ (1,0) [0|1] "" XXX
+ SG_ Brake_Pedal : 36|12@1+ (1,0) [0|4095] "" XXX
+ SG_ Signal4 : 48|16@1+ (1,0) [0|65535] "" XXX
+```
 
 ## Global Platform
 
