@@ -8,11 +8,11 @@
   - sending ["ES_Distance"]['Cruise_Cancel'] = 1 to cancel on brake and gas press is replaced with ["Brake_Pedal"]['Brake_Pedal'] = 5 (needs testing)
 
 - Crosstrek 2020 Hybrid
-  - CruiseControl and ES_Distance are missing
-  - ["Throttle"]['Throttle_Pedal'] is replaced with ["Throttle_Hybrid"]['Throttle_Pedal']
-  - ["Transmission"]['Gear'] is replaced with ["Transmission_Hybrid"]['Gear']
+  - Global CruiseControl, Transmission and ES_Distance messages are missing
+  - ["Throttle"]['Throttle_Pedal'] is replaced with ["Throttle_Hybrid"]['Throttle_Pedal'] on can1
+  - ["Transmission"]['Gear'] is Hybrid specific and on can1
   - 10Hz ES_DashStatus is used instead of CruiseControl for Cruise_On and Cruise_Activated signals
-  - ["Brake_Pedal"]['Brake_Pedal'] signal includes Eyesight brake signal (need to find driver brake signal to cancel on brake and gas press)
+  - ["Brake_Hybrid"]['Brake'] on can1 is used instead of ["Brake_Pedal"]['Brake_Pedal'] and ["Brake_Status"]['Brake']
 
 ### subaru_global_2020_hybrid_generated.dbc
 openpilot signal | formula | dbc signal |
