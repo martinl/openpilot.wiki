@@ -8,7 +8,7 @@
   - sending ["ES_Distance"]['Cruise_Cancel'] = 1 to cancel on brake and gas press is replaced with ["Brake_Pedal"]['Brake_Pedal'] = 5 (needs testing)
 
 - Crosstrek 2020 Hybrid
-  - Global CruiseControl, Transmission and ES_Distance messages are missing
+  - CruiseControl, Transmission and ES_Distance messages are missing
   - ["Throttle"]['Throttle_Pedal'] is replaced with ["Throttle_Hybrid"]['Throttle_Pedal'] on can1
   - ["Transmission"]['Gear'] is Hybrid specific and on can1
   - 10Hz ES_DashStatus is used instead of CruiseControl for Cruise_On and Cruise_Activated signals
@@ -20,7 +20,7 @@ openpilot signal | formula | dbc signal |
 -- | -- | -- |
 gas | ["Throttle_Hybrid"]['Throttle_Pedal'] / 255. | `SG_ Throttle_Pedal : 32\|8@1+ (1,0) [0\|255] "" XXX` |
 gasPressed | gas > 1e-5 |
-brakePressed | ["Brake_Hybrid"]['Brake'] | `SG_ Brake_Pedal : 24|8@1+ (1,0) [0|1] "" XXX`
+brakePressed | ["Brake_Hybrid"]['Brake'] | `SG_ Brake_Pedal : 24\|8@1+ (1,0) [0\|1] "" XXX`
 brakeLights | ret.brakePressed
 wheelSpeeds.fl | ["Wheel_Speeds"]['FL'] * CV.KPH_TO_MS | `SG_ FL : 51\|13@1+ (0.057,0) [0\|255] "kph" XXX`
 wheelSpeeds.fr | ["Wheel_Speeds"]['FR'] * CV.KPH_TO_MS | `SG_ FR : 12\|13@1+ (0.057,0) [0\|255] "kph" XXX`
@@ -32,7 +32,7 @@ leftBlindspot | ["BSD_RCTA"]['L_ADJACENT'] == 1 | `SG_ L_ADJACENT : 49\|1@1+ (1,
 leftBlindspot | ["BSD_RCTA"]['L_APPROACHING'] == 1| `SG_ L_APPROACHING : 59\|1@1+ (1,0) [0\|1] "" XXX`
 rightBlindspot | ["BSD_RCTA"]['R_ADJACENT'] == 1 | `SG_ R_ADJACENT : 48\|1@1+ (1,0) [0\|1] "" XXX`
 rightBlindspot | ["BSD_RCTA"]['R_APPROACHING'] == 1 | `SG_ R_APPROACHING : 58\|1@1+ (1,0) [0\|1] "" XXX`
-can_gear | ["Transmission"]['Gear'] | `SG_ Gear : 24\|8@1+ (1,0) [0\|255] "" XXX`
+can_gear | ["Transmission"]['Gear'] | `SG_ Gear : 44\|4@1+ (1,0) [0\|15] "" XXX`
 steeringAngle | ["Steering_Torque"]['Steering_Angle'] | `SG_ Steering_Angle : 32\|16@1- (-0.0217,0) [0\|255] "" X`
 steeringTorque | ["Steering_Torque"]['Steer_Torque_Sensor'] | `SG_ Steer_Torque_Sensor : 16\|11@1- (-1,0) [0\|3] "" XXX`
 steeringPressed | abs(ret.steeringTorque) > STEER_THRESHOLD[self.car_fingerprint] | 
@@ -48,6 +48,7 @@ doorOpen | ["BodyInfo"]['DOOR_OPEN_FL'] | `SG_ DOOR_OPEN_FL : 32\|1@1+ (1,0) [0\
 steerError | ["Steering_Torque"]['Steer_Error_1'] == 1 | `SG_ Steer_Error_1 : 12\|1@0+ (1,0) [0\|1] "" XXX`
 steerWarning | ["Steering_Torque"]['Steer_Warning'] == 1 | `SG_ Steer_Warning : 29\|1@1+ (1,0) [0\|1] "" XXX`
 self.es_lkas_msg | copy(["ES_LKAS_State"]) | `BO_ 802 ES_LKAS_State: 8 XXX`
+self.brake_msg | copy(["Brake_Pedal"]) | `BO_ 313 Brake_Pedal: 8 XXX`
 
 ## Global platform
 ### subaru_global_2017_generated.dbc
@@ -56,7 +57,7 @@ openpilot signal | formula | dbc signal |
 -- | -- | -- |
 gas | ["Throttle"]['Throttle_Pedal'] / 255. | `SG_ Throttle_Pedal : 32\|8@1+ (1,0) [0\|255] "" XXX` |
 gasPressed | gas > 1e-5 |
-brakePressed | ["Brake_Status"]['Brake'] | `SG_ Brake : 62|1@1+ (1,0) [0|1] "" XXX`
+brakePressed | ["Brake_Status"]['Brake'] | `SG_ Brake : 62\|1@1+ (1,0) [0\|1] "" XXX`
 brakeLights | ret.brakePressed
 wheelSpeeds.fl | ["Wheel_Speeds"]['FL'] * CV.KPH_TO_MS | `SG_ FL : 51\|13@1+ (0.057,0) [0\|255] "kph" XXX`
 wheelSpeeds.fr | ["Wheel_Speeds"]['FR'] * CV.KPH_TO_MS | `SG_ FR : 12\|13@1+ (0.057,0) [0\|255] "kph" XXX`
@@ -93,7 +94,7 @@ openpilot signal | formula | dbc signal |
 -- | -- | -- |
 gas | ["Throttle"]['Throttle_Pedal'] / 255. | `SG_ Throttle_Pedal : 0\|8@1+ (0.392157,0) [0\|255] "" XXX`
 gasPressed | gas > 1e-5 |
-brakePressed | ["Brake_Pedal"]['Brake_Pedal'] > 1e-5 | `SG_ Brake_Pedal : 16\|8@1+ (1,0) [0\|255] "" XXX`
+brakePressed | ["Brake_Pedal"]['Brake_Pedal'] > 2 | `SG_ Brake_Pedal : 16\|8@1+ (1,0) [0\|255] "" XXX`
 brakeLights | ret.brakePressed
 wheelSpeeds.fl | ["Wheel_Speeds"]['FL'] * CV.KPH_TO_MS | `SG_ FL : 0\|16@1+ (0.0592,0) [0\|255] "KPH" XXX`
 wheelSpeeds.fr | ["Wheel_Speeds"]['FR'] * CV.KPH_TO_MS | `SG_ FR : 16\|16@1+ (0.0592,0) [0\|255] "KPH" XXX`
@@ -126,7 +127,7 @@ self.es_accel_msg | copy(["ES_CruiseThrottle"]) | `BO_ 353 ES_CruiseThrottle: 8 
 
 # Openpilot output messages
 
-## Global Platform Gen2
+## Global Platform Gen2 / Hybrid
 Cancel on gas and brake press message (ES_Distance) is replaced with Brake_Pedal
 
 ```
