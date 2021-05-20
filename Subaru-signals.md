@@ -4,15 +4,17 @@
 
 - Outback 2020
   - can0 and can1 are swapped on eyesight connector (needs car harness pin swap)
-  - CruiseControl, Wheel_Speeds and ES_Distance messages have moved to CAN1
-  - sending ["ES_Distance"]['Cruise_Cancel'] = 1 to cancel on brake and gas press is replaced with ["Brake_Pedal"]['Brake_Pedal'] = 5 (needs testing)
+  - CruiseControl, Wheel_Speeds and ES_Distance and Brake_Status messages have moved to CAN1
+  - ["Brake_Pedal"]['Brake_Pedal'] signal is used to disengage ACC for brake and gas press
 
 - Crosstrek 2020 Hybrid
+  - can0 and can1 are swapped on eyesight connector (needs car harness pin swap)
   - CruiseControl, Transmission and ES_Distance messages are missing
   - ["Throttle"]['Throttle_Pedal'] is replaced with ["Throttle_Hybrid"]['Throttle_Pedal'] on can1
   - ["Transmission"]['Gear'] is Hybrid specific and on can1
-  - 10Hz ES_DashStatus is used instead of CruiseControl for Cruise_On and Cruise_Activated signals
-  - ["Brake_Hybrid"]['Brake'] on can1 is used instead of ["Brake_Pedal"]['Brake_Pedal'] and ["Brake_Status"]['Brake']
+  - ES_DashStatus is used instead of CruiseControl for Cruise_On and Cruise_Activated signals
+  - ["Brake_Hybrid"]['Brake'] on can1 is used instead of ["Brake_Status"]['Brake']
+  - ["Brake_Pedal"]['Brake_Pedal'] signal is used to disengage ACC for brake and gas press
 
 ## Global platform Hybrid
 ### subaru_global_2020_hybrid_generated.dbc
