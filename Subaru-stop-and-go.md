@@ -1,10 +1,10 @@
 Subaru stop and go adds automatic ACC resume when car in front starts moving.
 
-## Electric parking brake
-If there is car in front, car is stopped and ACC is in Hold wait until close_distance starts increasing and then send Throttle Throttle_Pedal signal.
+## Electric parking brake models
+If there is car in front, car is stopped and ACC is in Hold wait until distance to car in front starts increasing and then send gasPressed signal.
 
-## Manual parking brake
-If there is car in front and car is stopped for more than 0.5 seconds then send Brake_Pedal Speed signal until close_distance starts increasing.
+## Manual parking brake models
+If there is car in front and car is stopped for more than 0.5 seconds then send Brake_Pedal Speed signal until distance to car in front  starts increasing.
 
 ## Signals
 
