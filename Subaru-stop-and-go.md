@@ -31,5 +31,7 @@ If there is car in front and car is stopped for more than 0.5 seconds then send 
 - Forester 2019-2021
 
 ## Not supported models
+- Forester 2017-2018 - missing car_follow signal in dbc
+- WRX - missing car_follow signal in dbc
 - Crosstrek Hybrid 2020 - Hybrid_Throttle message is on can1
 - Outback 2020 - Throttle message is on both can0 and can1, does not react to message sent only on can0
