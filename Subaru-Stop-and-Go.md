@@ -44,6 +44,6 @@ Test branches
 
 ## Not supported models
 - Forester 2017-2018 - missing car_follow signal in dbc
-- WRX - missing car_follow signal in dbc
+- WRX 2018 - missing car_follow signal in dbc
 - Crosstrek Hybrid 2020 - Throttle_Hybrid message is on can1, Throttle message on can0 is not used
 - Outback 2020 - Throttle message is on both can0 and can1, does not react to message sent only on can0
