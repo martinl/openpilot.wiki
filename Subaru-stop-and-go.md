@@ -1,10 +1,12 @@
 Subaru stop and go feature enables automatic ACC resume when car in front starts moving. Using ACC Hold while car is stopped and there is no lead car is disabled.
 
 ## Electric parking brake models
-If there is car in front, car is stopped and ACC is in Hold, wait until distance to car in front starts increasing and then send gasPressed signal to Eyesight to get out of ACC Hold state.
+If there is car in front, car is stopped and ACC is in Hold, wait until distance to car in front starts increasing and then send gasPressed signal to Eyesight to resume ACC.
 
 ## Manual parking brake models
-If there is car in front and car is stopped for more than 0.5 seconds then send Brake_Pedal Speed signal to Eyesight (to avoid ACC disengage) until distance to car in front starts increasing. Manual parking brake method only works for Global Platform models.
+If there is car in front and car is stopped for more than 0.5 seconds then send Brake_Pedal Speed signal to Eyesight (to avoid ACC disengage) until distance to car in front starts increasing. 
+
+Note: Manual parking brake method currently works only for supported Global Platform models.
 
 ## TODO
 - find car_follow signal for preglobal Forester and WRX
