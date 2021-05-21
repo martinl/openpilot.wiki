@@ -6,7 +6,7 @@ If there is car in front, car is stopped and ACC is in Hold, wait until distance
 ## Manual parking brake models
 If there is car in front and car is stopped for more than 0.5 seconds then send Brake_Pedal Speed signal to Eyesight (to avoid ACC disengage) until distance to car in front starts increasing. 
 
-Note: Manual parking brake method currently works only for supported Global Platform models.
+Note: Manual parking brake method currently works only for supported Global Platform models and is experimental (needs more testing).
 
 ## Github
 Test branches
