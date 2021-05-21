@@ -1,12 +1,17 @@
-Subaru stop and go feature enables automatic ACC resume when car in front starts moving. Using ACC Hold while car is stopped and there is no lead car is disabled.
+Openpilot Subaru Stop and Go feature enables automatic ACC resume when car in front starts moving. Engaging ACC while car is stopped and there is no lead car is disabled.
 
 ## Electric parking brake models
-If there is car in front, car is stopped and ACC is in Hold, wait until distance to car in front starts increasing and then send gasPressed signal to Eyesight to resume ACC.
+If there is car in front, car is stopped and ACC is in Hold, wait until distance to car in front starts increasing and then send Throttle Throttle_Pedal signal to Eyesight to resume ACC.
 
 ## Manual parking brake models
 If there is car in front and car is stopped for more than 0.5 seconds then send Brake_Pedal Speed signal to Eyesight (to avoid ACC disengage) until distance to car in front starts increasing. 
 
 Note: Manual parking brake method currently works only for supported Global Platform models.
+
+## Github
+Test branches
+- https://github.com/martinl/panda/tree/subaru-sng-test
+- https://github.com/martinl/openpilot/tree/subaru-sng-test
 
 ## TODO
 - find car_follow signal for preglobal Forester and WRX
