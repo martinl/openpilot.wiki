@@ -28,10 +28,11 @@ If there is car in front and car is stopped for more than 0.5 seconds then send 
 - Brake_Pedal Speed (MPB)
 
 ## Supported models
+- Ascent 2019-2020
 - Outback 2015-2019
 - Legacy 2015-2019
-- Impreza 2017-2021
-- Crosstrek 2017-2021
+- Impreza 2017-2019
+- Crosstrek 2018-2019
 - Forester 2019-2021
 
 ## Not supported models
