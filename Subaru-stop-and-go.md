@@ -6,6 +6,10 @@ If there is car in front, car is stopped and ACC is in Hold, wait until distance
 ## Manual parking brake models
 If there is car in front and car is stopped for more than 0.5 seconds then send Brake_Pedal Speed signal (to avoid ACC disengage) until distance to car in front starts increasing.
 
+## TODO
+- find car_follow message/signal for preglobal Forester and WRX
+- automatic EPB/MPB detection, currently requires toggle in openpilot menu
+
 ## Signals
 
 ### Preglobal
