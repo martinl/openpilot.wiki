@@ -1,6 +1,7 @@
 # Openpilot Subaru fork
 ## Actively maintained branches
-* **subaru-PR-test** - test branch for subaru-PR-master, experimental FPv2 support
+* **subaru-PR-test** - test branch for upstreaming PR-s, experimental FPv2 support
+* **subaru-community** - subaru-PR-test with additional features - stop and go, LKAS alerts filtering, WIP models support
 
 ## Inactive branches (last update 2020-05-19)
 * **subaru-giraffe-stable** - stable branch with comma subaru giraffe support
