@@ -10,11 +10,10 @@ Note: Manual parking brake method currently works only for supported Global Plat
 
 ## Github
 Test branches
-- https://github.com/martinl/panda/tree/subaru-sng-test
-- https://github.com/martinl/openpilot/tree/subaru-sng-test
+- https://github.com/martinl/panda/tree/subaru-community
+- https://github.com/martinl/openpilot/tree/subaru-community
 
 ## TODO
-- find car_follow signal for preglobal Forester and WRX
 - automatic EPB/MPB detection, currently requires toggle in openpilot menu
 
 ## Signals
@@ -36,14 +35,14 @@ Test branches
 
 ## Supported models
 - Ascent 2019-2020
-- Outback 2015-2019
+- Forester 2017-2021
+- Crosstrek 2018-2020
+- Impreza 2017-2020
 - Legacy 2015-2019
-- Impreza 2017-2019
-- Crosstrek 2018-2019
-- Forester 2019-2021
+- Levorg 2016
+- Outback 2015-2019
+- WRX 2018
 
 ## Not supported models
-- Forester 2017-2018 - missing car_follow signal in dbc
-- WRX 2018 - missing car_follow signal in dbc
 - Crosstrek Hybrid 2020 - Throttle_Hybrid message is on can1, Throttle message on can0 is not used
 - Outback 2020 - Throttle message is on both can0 and can1, does not react to message sent only on can0
