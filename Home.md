@@ -11,4 +11,4 @@
 ## Related links
 * [Comma Subaru wiki](https://github.com/commaai/openpilot/wiki/Subaru)
 * [Bugsy Subaru-PR branch](https://github.com/bugsy924/openpilot/)
-* [Creating Openpilot fingerprints](https://community.comma.ai/wiki/index.php/Creating_Fingerprints)
+* [Creating Openpilot fingerprints](https://github.com/commaai/openpilot/wiki/Fingerprinting)
