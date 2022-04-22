@@ -37,6 +37,7 @@ rightBlindspot | ["BSD_RCTA"]['R_APPROACHING'] == 1 | `SG_ R_APPROACHING : 58\|1
 can_gear | ["Transmission"]['Gear'] | `SG_ Gear : 44\|4@1+ (1,0) [0\|15] "" XXX`
 steeringAngle | ["Steering_Torque"]['Steering_Angle'] | `SG_ Steering_Angle : 32\|16@1- (-0.0217,0) [0\|255] "" X`
 steeringTorque | ["Steering_Torque"]['Steer_Torque_Sensor'] | `SG_ Steer_Torque_Sensor : 16\|11@1- (-1,0) [0\|3] "" XXX`
+steeringTorqueEPS | ["Steering_Torque"]['Steer_Torque_Output'] | `SG_ Steer_Torque_Output : 48\|11@1- (-1,0) [-1000\|1000] "" XXX`
 steeringPressed | abs(ret.steeringTorque) > STEER_THRESHOLD[self.car_fingerprint] | 
 cruiseState.enabled | ["ES_DashStatus"]['Cruise_Activated'] != 0 | `SG_ Cruise_Activated : 36\|1@1+ (1,0) [0\|1] "" XXX`
 cruiseState.available | ["ES_DashStatus"]['Cruise_On'] != 0 | `SG_ Cruise_On : 49\|1@1+ (1,0) [0\|1] "" XXX`
