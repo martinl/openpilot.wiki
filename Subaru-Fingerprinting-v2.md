@@ -22,9 +22,16 @@ Full fingerprint scans all ecus in the car to get descriptions and firmware vers
 
 - Switch Enabled toggle Off in Openpilot menu to put Openpilot in passive mode
 
+- Create /data/cpuset.sh to set cpu affinity (for C2 only)
+```
+echo $$ > /dev/cpuset/app/tasks
+# (our parent, tmux, also gets all the cores)
+echo $PPID > /dev/cpuset/app/tasks
+```
 - Run these commands in 2 separate sessions (SSH into EON, run "tmux a" and press "\` + c" to create new sessions)...  
-in first session run:  
-    `pkill boardd`  
+in first session run:
+    `../cpuset.sh`  
+    `pkill boardd`
     `/data/openpilot/selfdrive/boardd/boardd`  
 in second session run (one line):  
     `PYTHONPATH=/data/openpilot /data/openpilot/selfdrive/car/ecu_list_subaru.py --scan`  
