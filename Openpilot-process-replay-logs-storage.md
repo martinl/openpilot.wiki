@@ -4,7 +4,7 @@ Openpilot allows recording custom fork process replay reference logs (https://gi
 
 This guide is for setting up git lfs backend repo to store openpilot models and process replay logs (and to avoid github lfs quota limits).
 
-- Create new git repo on Gitlab for lfs backend (eg openpilot-lfs)
+- Create new git repo on gitlab for lfs storage backend (eg openpilot-lfs) and set up access using ssh key
 - Add upstream repo, fetch lfs objects and push them to your own lfs backend repo
 
 ```
@@ -23,6 +23,22 @@ git lfs update
 
 # push lfs objects to your own backend repo
 git lfs push
+
+# add process replay logs to git lfs tracking
+git lfs track "*.bz2"
+git commit -am 'Update git lfs config'
+```
+
+Run process replay tests (only works on Ubuntu)
+```
+./selfdrive/test/process_replay/test_processes.py --update-refs
+# add process replay logs to git
+git add -f selfdrive/test/process_replay/fakedata/*.bz2
+# check git lfs
+git lfs status
+# commit and push
+git commit -am 'Add process replay reference logs'
+git push
 ```
 
 ### Scripts
