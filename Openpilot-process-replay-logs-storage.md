@@ -22,7 +22,7 @@ git config -f .lfsconfig lfs.pushurl ssh://git@gitlab.com/martinlillepuu/openpil
 git lfs update
 
 # push lfs objects to your own backend repo
-git lfs push
+git lfs push origin subaru-community-c2-2022-06-16
 
 # add process replay logs to git lfs tracking
 git lfs track "*.bz2"
