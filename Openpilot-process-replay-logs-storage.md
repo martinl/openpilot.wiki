@@ -1,6 +1,6 @@
 DRAFT
 
-Openpilot allows recording custom fork process replay reference logs (https://github.com/commaai/openpilot/blob/master/selfdrive/test/process_replay/README.md)
+Openpilot allows recording process replay reference logs for master-based custom forks (https://github.com/commaai/openpilot/blob/master/selfdrive/test/process_replay/README.md)
 
 This guide is for setting up git lfs backend repo to store openpilot models and process replay logs (and to avoid github lfs quota limits).
 
