@@ -31,6 +31,7 @@ git commit -am 'Update git lfs config'
 
 Run process replay tests (only works on Ubuntu)
 ```
+scons -i
 ./selfdrive/test/process_replay/test_processes.py --update-refs
 # add process replay logs to git
 git add -f selfdrive/test/process_replay/fakedata/*.bz2
