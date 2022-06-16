@@ -34,10 +34,13 @@ Run process replay tests (only works on Ubuntu)
 scons -i
 ./selfdrive/test/process_replay/test_processes.py
 ../update-ref-commit.sh
-# old way:
-#./selfdrive/test/process_replay/update_refs.py --no-upload
 # add process replay logs to git
 git add -f selfdrive/test/process_replay/fakedata/*.bz2
+
+# for c2 branches use
+# ./selfdrive/test/process_replay/update_refs.py --no-upload
+# git add -f selfdrive/test/process_replay/*.bz2
+
 # check git lfs
 git lfs status
 # commit and push
