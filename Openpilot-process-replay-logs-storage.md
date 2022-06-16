@@ -11,10 +11,10 @@ This guide is for setting up git lfs backend repo to store openpilot models and 
 # add upstream repo
 git remote add upstream https://github.com/commaai/openpilot
 
-# fetch lfs objects from upstream
+# fetch lfs objects referenced by upstream master branch
 git fetch upstream
 git lfs install
-git lfs fetch --all upstream
+git lfs fetch upstream master
 
 # switch lfs backend
 git config -f .lfsconfig lfs.url https://gitlab.com/martinlillepuu/openpilot-lfs.git/info/lfs
@@ -32,7 +32,10 @@ git commit -am 'Update git lfs config'
 Run process replay tests (only works on Ubuntu)
 ```
 scons -i
-./selfdrive/test/process_replay/test_processes.py --update-refs
+./selfdrive/test/process_replay/test_processes.py
+../update-ref-commit.sh
+# old way:
+#./selfdrive/test/process_replay/update_refs.py --no-upload
 # add process replay logs to git
 git add -f selfdrive/test/process_replay/fakedata/*.bz2
 # check git lfs
