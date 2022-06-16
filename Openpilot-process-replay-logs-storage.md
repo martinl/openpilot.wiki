@@ -48,6 +48,21 @@ git commit -am 'Add process replay reference logs'
 git push
 ```
 
+Diff for adding git lfs pull command to github process replay workflow
+```
+--- a/.github/workflows/selfdrive_tests.yaml
++++ b/.github/workflows/selfdrive_tests.yaml
+@@ -321,6 +321,8 @@ jobs:
+     - uses: actions/checkout@v3
+       with:
+         submodules: true
++    - name: Pull LFS
++      run: git lfs pull
+     - name: Cache dependencies
+       id: dependency-cache
+       uses: actions/cache@v2
+```
+
 ### Scripts
 
 git-lfs-mlp.sh
