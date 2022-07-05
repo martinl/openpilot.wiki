@@ -37,7 +37,7 @@ Run process replay tests (only works on Ubuntu)
 export PYTHONPATH=$PWD
 pipenv shell
 scons -i
-./selfdrive/test/process_replay/test_processes.py
+FILEREADER_CACHE='1' ./selfdrive/test/process_replay/test_processes.py
 ../update-ref-commit.sh
 # add process replay logs to git
 git add -f selfdrive/test/process_replay/fakedata/*.bz2
