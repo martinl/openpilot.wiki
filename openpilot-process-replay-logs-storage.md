@@ -49,7 +49,7 @@ git add -f selfdrive/test/process_replay/fakedata/*.bz2
 # check git lfs
 git lfs status
 # commit and push
-git commit -am 'Add process replay reference logs'
+git commit -am 'Add process replay reference logs, update ref commit'
 git push
 ```
 
