@@ -34,6 +34,8 @@ git commit -am 'Update git lfs config'
 
 Run process replay tests (only works on Ubuntu)
 ```
+export PYTHONPATH=$PWD
+pipenv shell
 scons -i
 ./selfdrive/test/process_replay/test_processes.py
 ../update-ref-commit.sh
