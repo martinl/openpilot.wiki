@@ -14,7 +14,7 @@ git remote add upstream https://github.com/commaai/openpilot
 # fetch lfs objects referenced by upstream master branch
 git fetch upstream
 git lfs install
-git lfs fetch --all upstream master
+git lfs fetch --all upstream
 
 # switch lfs backend
 git config -f .lfsconfig lfs.url https://gitlab.com/martinlillepuu/openpilot-lfs.git/info/lfs
