@@ -36,6 +36,7 @@ Run process replay tests (only works on Ubuntu)
 ```
 export PYTHONPATH=$PWD
 pipenv shell
+pipenv install
 scons -i
 git rm selfdrive/test/process_replay/fakedata/*.bz2
 FILEREADER_CACHE='1' ./selfdrive/test/process_replay/test_processes.py
