@@ -94,6 +94,7 @@ git lfs update
 
 # push all upstream master objects
 git lfs push --all upstream master
+git lfs push --all origin
 ```
 
 References:
