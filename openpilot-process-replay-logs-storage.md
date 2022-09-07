@@ -79,6 +79,23 @@ ref_commit=$(git rev-parse HEAD)
 echo -n $ref_commit > selfdrive/test/process_replay/ref_commit
 ```
 
+Update lfs objects after merge
+```
+# switch to upstream lfs backend
+git config -f .lfsconfig lfs.url https://gitlab.com/commaai/openpilot-lfs.git/info/lfs
+git config -f .lfsconfig lfs.pushurl ssh://git@gitlab.com/commaai/openpilot-lfs.git
+git lfs update
+git lfs fetch --all upstream
+
+# switch to local lfs backend
+git config -f .lfsconfig lfs.url https://gitlab.com/martinlillepuu/openpilot-lfs.git/info/lfs
+git config -f .lfsconfig lfs.pushurl ssh://git@gitlab.com/martinlillepuu/openpilot-lfs.git
+git lfs update
+
+# push all upstream master objects
+git lfs push --all upstream master
+```
+
 References:
 
 https://www.atlassian.com/git/tutorials/git-lfs#creating-new-repository
