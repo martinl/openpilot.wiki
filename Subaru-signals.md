@@ -2,10 +2,12 @@
 
 ## Global platform Gen2
 
-- Outback 2020
+- Outback/Legacy 2020
   - can0 and can1 are swapped on eyesight connector (Subaru B car harness)
   - CruiseControl, Wheel_Speeds, ES_Brake, ES_Status, ES_Distance and Brake_Status messages have moved to CAN1
   - ["Brake_Pedal"]['Brake_Pedal'] signal is used to disengage ACC for brake and gas press
+
+## Global platform Hybrid
 
 - Crosstrek 2020 Hybrid
   - can0 and can1 are swapped on eyesight connector (Subaru B car harness)
@@ -16,7 +18,6 @@
   - ["Brake_Hybrid"]['Brake'] on can1 is used instead of ["Brake_Status"]['Brake']
   - ["Brake_Pedal"]['Brake_Pedal'] signal is used to disengage ACC for brake and gas press
 
-## Global platform Hybrid
 ### subaru_global_2020_hybrid_generated.dbc
 openpilot signal | formula | dbc signal |
 -- | -- | -- |
