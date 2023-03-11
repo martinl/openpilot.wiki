@@ -3,7 +3,7 @@
 Fingerprinting 2.0 is using car ECU firmware versions to identify make and model
 
 ## Prerequisites
-- switch to subaru-PR-test fork
+- switch to subaru-community fork
 
 ## Get Fingerprint 2.0
 
