@@ -57,9 +57,9 @@ It is currently possible to do basic acceleration and braking control by linearl
 
 ### GEN2 longitudinal signals when using second external panda
 
-#### panda1 bus0: can0 (car)
+#### panda1 bus0: can0 (car, cp)
 
-#### panda1 bus2: can2 (eyesight)
+#### panda1 bus2: can2 (eyesight, cp_cam)
 - es_lkas
 - es_dashstatus
 - es_lkas_state
@@ -68,6 +68,7 @@ It is currently possible to do basic acceleration and braking control by linearl
 - wheel_speeds
 - cruisecontrol
 - brake_status
+
 #### panda2 bus2: can6 (eyesight, cp_adas)
 - es_brake
 - es_distance
