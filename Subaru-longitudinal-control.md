@@ -55,7 +55,7 @@ It is currently possible to do basic acceleration and braking control by linearl
 - [ES_Distance][Close_Distance] (0..255) 20Hz close distance to object in front (0..255 = 0..6m) @ 20Hz
 - [ES_Distance][Distance_Swap] (0/1) close distance trigger 
 
-### GEN2 longitudinal signals when using second external panda
+### GEN2 longitudinal RX signals when using second external panda
 
 #### panda1 bus0: can0 (car side1, cp)
 - Throttle
@@ -67,7 +67,7 @@ It is currently possible to do basic acceleration and braking control by linearl
 - BodyInfo
 
 #### panda1 bus2: can2 (camera side1, cp_cam)
-- ES_KLAS
+- ES_LKAS
 - ES_DashStatus
 - ES_LKAS_State
 - Infotainment_Status
@@ -81,3 +81,22 @@ It is currently possible to do basic acceleration and braking control by linearl
 - ES_Brake
 - ES_Status
 - ES_Distance
+
+### GEN2 longitudinal TX signals when using second external panda
+
+#### panda1 bus0: can0 (car side1, cp)
+- ES_LKAS
+- ES_LKAS_State
+- ES_DashStatus
+- Infotainment_Status
+
+#### panda1 bus2: can2 (camera side1, cp_cam)
+
+#### panda2 bus0: can4 (car side2, cp_body)
+- ES_Brake
+- ES_Status
+- ES_Distance
+
+#### panda2 bus2: can6 (camera side2, cp_adas)
+- CruiseControl
+- Brake_Status
