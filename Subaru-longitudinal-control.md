@@ -14,8 +14,8 @@ It is currently possible to do basic acceleration and braking control by linearl
 
 ## TODO
 
-- acceleration control modeled after stock acc outputs  (rpm and throttle output signals)
-- acceleration limits enforcement (min -3.5 m/s2, max 2.0 m/s2)
+- acceleration control modeled after stock acc outputs  (rpm and throttle output signals) - current implementation is close enough to be usable
+- acceleration limits enforcement (min -3.5 m/s2, max 2.0 m/s2) - using openpilot imu or can ecu signals?
 - longitudinal PID tuning
 
 ### Details
