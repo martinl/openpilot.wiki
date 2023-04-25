@@ -54,3 +54,21 @@ It is currently possible to do basic acceleration and braking control by linearl
 - [ES_DashStatus][Far_Distance] (0..15) medium distance to object in front @ 10Hz ( [Far_Distance Scaling](https://github.com/martinl/opendbc/blob/subaru-global-2020/subaru_global_2017_generated.dbc#L239) )
 - [ES_Distance][Close_Distance] (0..255) 20Hz close distance to object in front (0..255 = 0..6m) @ 20Hz
 - [ES_Distance][Distance_Swap] (0/1) close distance trigger 
+
+### GEN2 longitudinal signals when using second external panda
+
+#### panda1 bus0: can0 (car)
+
+#### panda1 bus2: can2 (eyesight)
+- es_lkas
+- es_dashstatus
+- es_lkas_state
+
+#### panda2 bus0: can4 (car, cp_body)
+- wheel_speeds
+- cruisecontrol
+- brake_status
+#### panda2 bus2: can6 (eyesight, cp_adas)
+- es_brake
+- es_distance
+- es_status
