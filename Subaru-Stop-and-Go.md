@@ -1,3 +1,10 @@
+# TODO v2.0
+Use SnG as a proof of concept for UDS stuff on Subaru, and flush out what we will need to do for getting keys for all gen2 cars
+Refactor gen1 long to be detached from stock cruise state (which is already useful, to prevent the laggy speed indicator seen here: ⁠subaru⁠
+Gen2 can then use the same logic as gen1, except reading the buttons over UDS
+
+
+# v1.0
 Openpilot Subaru Stop and Go feature enables automatic ACC resume when car in front starts moving. Engaging ACC while car is stopped and there is no lead car is disabled.
 
 ## Electric parking brake models
