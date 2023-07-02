@@ -24,8 +24,8 @@ git lfs update
 # push local lfs objects
 git lfs push origin subaru-community-c2-2022-06-16
 
-# push all upstream master objects
-git lfs push --all upstream master
+# push all upstream objects
+git lfs push --all upstream
 
 # add process replay logs to git lfs tracking
 git lfs track "*.bz2"
