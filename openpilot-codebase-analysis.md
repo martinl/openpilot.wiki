@@ -1,4 +1,4 @@
-# openpilot Codebase Analysis
+# openpilot codebase analysis
 
 ## What is openpilot?
 
