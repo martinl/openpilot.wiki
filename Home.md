@@ -1,8 +1,9 @@
 # Openpilot Subaru fork
 ## Actively maintained branches
-* **subaru-community** - subaru-PR-test with additional features - stop and go, LKAS alerts filtering, WIP models support
+N/A
 
 ## Inactive branches)
+* **subaru-community** - subaru-PR-test with additional features - stop and go, LKAS alerts filtering, WIP models support
 * **subaru-PR-test** - test branch for upstreaming PR-s, experimental FPv2 support
 * **subaru-giraffe-stable** - stable branch with comma subaru giraffe support
 * **subaru-giraffe-devel** - dev branch for supporting comma.ai subaru giraffe (relay), rebased from comma devel
