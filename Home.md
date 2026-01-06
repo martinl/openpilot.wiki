@@ -1,4 +1,7 @@
 # Openpilot Subaru fork
+
+[DeepWiki docs](https://deepwiki.com/martinl/openpilot)
+
 ## Actively maintained branches
 N/A
 
