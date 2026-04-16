@@ -1,6 +1,6 @@
 # CAN bus signals for openpilot BYD ports
 
-## BYD Sealion 7
+## BYD Sealion 7 (WIP)
 
 ### byd_sealion_7.dbc
 openpilot signal | formula | dbc signal |
